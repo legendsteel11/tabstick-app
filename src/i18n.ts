@@ -337,6 +337,16 @@ const dict = {
       //   자리라 앞세울 것이 다르다. 앱은 새 판이 나오면 지난 판 줄을 아예 안 보여 주므로
       //   여기서 갈려도 두 화면이 나란히 놓일 일이 없다.
       notes: [
+        // 2.5.1은 이번 판의 세 줄만 적는다(2026-11-11). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다. 셋째 줄은 고친 것이지만
+        // 옛 문제가 아니라 지금의 동작으로 적었다.
+        {
+          version: '2.5.1',
+          items: [
+            '창에 붙은 스티커는 위아래로 드래그를 시작해도 옆으로 더 크게 당기면 분리할 수 있습니다',
+            '팔레트와 스티커의 툴팁이 다른 스티커를 가리지 않는 위치에 표시되도록 변경되었습니다',
+            '팔레트를 숨긴 채 시작하면 작업 표시줄과 Alt + Tab에 표시되지 않도록 변경되었습니다',
+          ],
+        },
         // 2.5.0은 이번 판의 일곱 줄만 적는다(2026-10-15). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다 - 첫 줄(굵게)이
         // 판 번호를 올린 까닭인 드래그라 받을지 정하는 사람에게도 그대로 맞는다.
         {
@@ -878,6 +888,15 @@ const dict = {
       notesOlder: 'Older update notes',
       notesNewer: 'Newer update notes',
       notes: [
+        // 2.5.1 - 국문 카드 주석과 같다. 1번은 검수에서 스티커를 주어로 앞에 두었다.
+        {
+          version: '2.5.1',
+          items: [
+            'A sticker on a window now detaches when you pull it farther sideways, even if the drag started up or down',
+            'Tooltips on the palette and on stickers now appear beside them, clear of the other stickers',
+            'When TabStick starts with the palette hidden, it now stays off the taskbar and out of Alt + Tab',
+          ],
+        },
         // 2.5.0 - 국문 카드 주석과 같다. 4번은 `text size`가 없으면 메모 자체를 바꾸는 것처럼 읽혀 넣었고, 5번은 새 기능임을
         // 드러내려고 `now`를 넣었다(검수).
         {
@@ -1403,6 +1422,15 @@ const dict = {
       bothApps: '.NET 8 デスクトップ ランタイムを一度インストールしておけば、軽量版が使えるようになり、別のアプリ Edgetree も小さなファイル1つで使えます。（ダウンロード容量が小さく、メモリも実際の使用量で表示されます）',
       smartscreenNote: '初回起動時に「WindowsによってPCが保護されました」と表示された場合は、[詳細情報] → [実行] を押してください。',
       notes: [
+        // 2.5.1 - 국문 카드 주석과 같다.
+        {
+          version: '2.5.1',
+          items: [
+            'ウィンドウに貼ったステッカーは、上下にドラッグし始めても、横に大きく引けば外せるようになりました',
+            'パレットとステッカーのツールチップが、ほかのステッカーに重ならない位置に表示されるようになりました',
+            'パレットを非表示にしたまま起動したとき、タスクバーや Alt + Tab に表示されないようになりました',
+          ],
+        },
         // 2.5.0 - 국문 카드 주석과 같다. 1번은 `貼り付け`가 붙여넣기로 먼저 읽혀 `貼れる`로, 4번은 `編集中のメモ`로 적는다(검수).
         // 7번의 설정 이름은 앱 일문 UI(`ステッカーサイズ`)와 같다.
         {
