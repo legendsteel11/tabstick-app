@@ -230,28 +230,28 @@ const dict = {
         { title: '전체 잠금', desc: '자리를 비울 때 전체 잠금을 선택하면 부착된 메모가 한 번에 접히고 잠깁니다. 팔레트와 트레이 메뉴 양쪽에서 사용할 수 있습니다.' },
         // 저장과 백업을 한 칸에 합쳤다(2026-07-28). 둘 다 '알아서 남긴다'는 한 얘기라
         // 따로 세울 때보다 붙여 놓는 편이 뜻이 선명하고, 그 자리에 자동 시작이 들어왔다.
-        { title: '자동 저장·백업', desc: '글자를 입력하거나 바꿀 때 자동으로 저장되고, 앱을 종료하거나 내용을 삭제할 때는 따로 백업을 남깁니다.' },
+        // 2026-11-30(v2.6.0) 끝에 보관 기간 한 문장을 더했다. 설정 이름 그대로가 아니라 풀어 쓴 말이다(카드 본문이라).
+        { title: '자동 저장·백업', desc: '글자를 입력하거나 바꿀 때 자동으로 저장되고, 앱을 종료하거나 내용을 삭제할 때는 따로 백업을 남깁니다. 백업 보관 기간은 설정에서 선택할 수 있습니다.' },
         // 2026-08-18. 사용방법 6단계에 '파일로 내보내거나' 한 마디로 묻혀 있던 것을 꺼냈다.
         // 앞 칸(자동 저장·백업)과 나란히 둔다 - '앱이 알아서 남기는 것' 다음에 '내가 꺼내 가는
         // 것'이 오는 차례다.
         { title: '파일로 내보내기', desc: '스티커 관리에서 아홉 개의 메모를 한자리에서 확인하고, TXT나 CSV 파일로 내보낼 수 있습니다.' },
+        // 2026-11-30(v2.6.0). '자동 시작' 카드 자리를 받았다(카드 수 12 그대로). 앞 칸(파일로 내보내기)과 같은 '내가 꺼내 가는 것'이라
+        // 그 바로 뒤에 둔다. 제목은 메뉴 이름(`이미지로 저장`) 그대로다 - 카드를 읽고 메뉴에서 같은 말을 찾는다.
+        { title: '이미지로 저장', desc: '스티커 우클릭 메뉴에서 메모 전체를 PNG 이미지로 저장할 수 있습니다. 클립보드에도 함께 복사되어 메신저에 바로 붙여 넣거나 휴대폰으로 보낼 수 있습니다.' },
         // 2026-08-03에 들어왔다. '편집 기능'(우클릭으로 기호·구분선 입력)이 있던 자리인데,
         // 그 카드가 말하던 것을 이 카드가 넓혀서 담는다 - 둘을 나란히 두면 사용자 눈에는
         // 같은 얘기가 두 번이다.
         { title: '목록과 체크박스', desc: '여러 줄을 선택해 기호를 누르면 각 줄 앞에 붙습니다. 할 일에는 체크박스를 달아 Ctrl+클릭으로 사용하세요.' },
         { title: '메모 색 만들기', desc: '메모지 색을 취향대로 바꿔 보세요. 여섯 칸마다 배경색과 글자 색을 프리셋으로 만들고 언제든지 선택해 사용할 수 있습니다.' },
         { title: '스티커 찾기', desc: '팔레트에서 떠난 스티커를 추적하고 회수할 수 있습니다.' },
-        // 2026-08-18. '자동 시작' 바로 앞에 세운다 - 부팅으로 시작하면 트레이에서 뜨므로,
-        // 두 칸이 이어서 읽혀야 "그러면 팔레트는 어디 갔나"가 그 자리에서 풀린다.
+        // 2026-08-18. 원래 '자동 시작' 바로 앞에 세웠다 - 부팅으로 시작하면 트레이에서 뜨므로 두 칸이 이어 읽히게.
+        // ▣ 2026-11-30(v2.6.0)에 '자동 시작' 카드를 뺐다 - 설정 한 줄이라 기능 카드로 세울 만하지 않다. 팔레트를 숨겨도 트레이에
+        //   남는다는 것은 아래 '트레이 메뉴' 카드가 말한다. 그 자리는 '이미지로 저장'이 받았다(파일로 내보내기 뒤).
         // 2026-08-25에 특징 카드에서 내려온 항목. 문장은 그때 것 그대로다. 카드 한 자리를
         // 내주기에는 약하다고 보았을 뿐, 기능이 없어진 것이 아니라 설명이 사라지면 안 된다.
         { title: '팔레트 모양과 크기', desc: '기본형, 가로형, 세로형, 그리고 크기를 취향대로 선택하세요. 팔레트는 트레이 메뉴에서 언제든지 다시 불러올 수 있습니다.' },
         { title: '트레이 메뉴', desc: '팔레트를 숨겨도 트레이 아이콘은 그대로 남습니다. 우클릭하면 팔레트와 같은 색이 표시되어 스티커를 바로 집을 수 있고, 전체 잠금과 스티커 관리도 여기에 있습니다.' },
-        // ⚠ 1.4.5에서 동작이 바뀌었다. 그 전에는 부팅 때도 팔레트가 함께 떴는데, 이제 **부팅으로
-        // 시작하면 팔레트 없이 트레이에서** 올라온다. 카드 제목은 '자동 시작'을 두되 본문 첫
-        // 마디는 설정의 실제 라벨('윈도우 시작 시 실행')과 맞춘다 - 제목은 기능 이름이고,
-        // 설정에서 찾을 사람은 본문의 라벨로 찾는다.
-        { title: '자동 시작', desc: '윈도우 시작 시 함께 실행되도록 설정할 수 있습니다. 이 경우 화면을 가리지 않도록 팔레트 없이 트레이에서 시작합니다.' },
         // 2026-10-11(v2.4.1 폴란드어). 열두 칸째라 3열에 정확히 떨어진다. 본문의 언어 이름은 **읽는 사람의 언어로** 적는다 -
         // 문장 안에 못 읽는 글자가 끼면 무엇이 지원되는지 안 읽힌다(그 언어 글자로 적는 것은 히어로 줄의 몫이다).
         // 끝 문장은 번역 참여 안내이고, `문의 메일`은 푸터 링크 이름(`문의`)과 맞춘 말이다.
@@ -822,21 +822,20 @@ const dict = {
         { title: 'Lock a note', desc: 'Lock a note you do not want to change. A locked note cannot be edited or cleared until you unlock it.' },
         // 국문 '전체 잠금'과 짝. UI 라벨이 그대로 Lock all이라 문장 안에서도 그 말을 쓴다.
         { title: 'Lock all', desc: 'Stepping away from the desk? Lock all folds every attached note away at once. It sits on the palette and in the tray menu.' },
-        { title: 'Saves and backs up on its own', desc: 'Saves as you type or edit, and writes a separate backup whenever the app closes or you delete a note.' },
+        // 2026-11-30 - 국문 카드와 같이 보관 기간 한 문장을 더했다.
+        { title: 'Saves and backs up on its own', desc: 'Saves as you type or edit, and writes a separate backup whenever the app closes or you delete a note. In Settings, you can choose how long backups are kept.' },
         // 국문 '파일로 내보내기'와 짝. 보관함의 영문 라벨은 Stickers다(tray.archive).
         { title: 'Export to a file', desc: 'Open Stickers to see all nine notes in one place, and export them as a TXT or CSV file.' },
+        // 2026-11-30(v2.6.0) - 국문 '이미지로 저장'과 짝. 제목은 메뉴 라벨 `Save as image` 그대로다.
+        { title: 'Save as image', desc: 'Save a whole note as a PNG from the sticker’s right-click menu. It’s copied to the clipboard too, ready to paste into a chat or send to your phone.' },
         // ▣ 사용방법 3단계와 겹치던 절차 설명을 걷고 쓰임 쪽으로 돌렸다(2026-08-18 검수).
         { title: 'Lists and checkboxes', desc: 'Put a bullet or a dash at the head of your lines, and give a to-do a checkbox you can tick with Ctrl+click.' },
         { title: 'Save your own colors', desc: 'Save a background and a text color in each of the six slots as presets, ready to pick whenever you want.' },
         // 'has left the palette'는 스티커가 스스로 나간 것으로 읽혔다(2026-08-18 검수).
         { title: 'Find a sticker', desc: 'Track down a sticker that’s out on a window and bring it back to the palette.' },
-        // 국문 '트레이 메뉴'와 짝. 'Start with Windows' 앞에 두는 이유는 국문 주석에.
+        // 국문 '트레이 메뉴'와 짝. 'Start with Windows' 카드는 2026-11-30에 뺐다(국문 주석).
         { title: 'Palette shape and size', desc: 'Pick default, row, or column, then set the size you want. The palette is always a tray-menu click away.' },
         { title: 'Tray menu', desc: 'Hide the palette and the tray icon stays put. Right-click it for the same colors as the palette — pick up a sticker straight away, or reach Lock all and Stickers from there.' },
-        // ⚠ 1.4.5에서 동작이 바뀌었다 - 부팅으로 시작하면 팔레트 없이 트레이에서 뜬다.
-        // 설정의 실제 라벨은 'Start with Windows'라 제목을 그대로 두고 본문이 새 동작을 말한다.
-        // 제목이 주어를 못 세워서 본문 첫 마디에 TabStick을 적는다(검수).
-        { title: 'Start with Windows', desc: 'Set TabStick to run when Windows starts. It comes up in the tray with the palette hidden, so nothing covers your screen.' },
         // 2026-10-11 - 국문 카드 주석과 같다. 영문 푸터 링크 이름이 `Requests`라 "email"이라 부르지 않고 링크가 아래 있다고만
         // 말한다. `your language`는 그대로다 - 모든 나라 사람이 들어오는 페이지라 정확히 맞는 말이다.
         { title: 'Four languages', desc: 'Use TabStick in English, Korean, Japanese or Polish. Can you translate it into your language? Let me know by email — the link is at the bottom of this page.' },
@@ -1343,11 +1342,18 @@ const dict = {
         },
         {
           title: '自動保存・バックアップ',
-          desc: '文字を入力したり変えたりするたびに自動で保存され、アプリを終了するときや内容を削除するときには、別にバックアップを残します。',
+          // 2026-11-30 - 국문 카드와 같이 보관 기간 한 문장을 더했다.
+          desc: '文字を入力したり変えたりするたびに自動で保存され、アプリを終了するときや内容を削除するときには、別にバックアップを残します。バックアップの保存期間は設定で選べます。',
         },
         {
           title: 'ファイルへの書き出し',
           desc: 'アプリメニューの[ステッカー]で9枚のメモを一か所にまとめて確認し、TXTやCSVファイルに書き出せます。',
+        },
+        // 2026-11-30(v2.6.0) - 국문 '이미지로 저장'과 짝. 제목은 메뉴 라벨 `画像として保存` 그대로다. 카드 본문이라 PNG 앞뒤를
+        // 띄우지 않는다(옆 카드의 `TXTやCSV`와 같게).
+        {
+          title: '画像として保存',
+          desc: 'ステッカーの右クリックメニューから、メモ全体をPNG画像として保存できます。クリップボードにもコピーされるので、チャットにそのまま貼り付けたり、スマートフォンに送ったりできます。',
         },
         {
           title: 'リストとチェックボックス',
@@ -1368,10 +1374,6 @@ const dict = {
         {
           title: 'トレイメニュー',
           desc: 'パレットを隠しても、トレイアイコンはそのまま残ります。右クリックするとパレットと同じ色が並び、ステッカーをすぐつかめます。全体ロックと［ステッカー］もここから開けます。',
-        },
-        {
-          title: '自動起動',
-          desc: 'Windowsの起動と同時に実行するよう設定できます。このときは画面を覆わないよう、パレットを出さずにトレイから始まります。',
         },
         // 2026-10-11 - 국문 카드 주석과 같다. 제목은 소프트웨어 관용인 `〜言語対応`(か国語는 사람이 하는 말을 셀 때)이고,
         // 다른 카드 제목처럼 명사형이다. 끝은 일문 푸터 링크 이름 `お問い合わせ` 그대로라 바로 찾아간다.
