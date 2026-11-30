@@ -337,6 +337,17 @@ const dict = {
       //   자리라 앞세울 것이 다르다. 앱은 새 판이 나오면 지난 판 줄을 아예 안 보여 주므로
       //   여기서 갈려도 두 화면이 나란히 놓일 일이 없다.
       notes: [
+        // 2.6.0은 이번 판의 네 줄만 적는다(2026-11-30). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다 - 첫 줄(굵게)이 새 기능인
+        // 이미지로 저장이라 받을지 정하는 사람에게도 그대로 맞는다. 셋째·넷째 줄은 고친 것이지만 지금의 동작으로 적었다.
+        {
+          version: '2.6.0',
+          items: [
+            '스티커 우클릭 메뉴의 [이미지로 저장]으로 메모 전체를 PNG 이미지로 저장하고 클립보드에 복사할 수 있습니다',
+            '설정의 [메모 백업 보관 기간]에서 30일, 90일, 1년을 선택해 기간이 지난 백업을 자동으로 삭제할 수 있습니다',
+            '[윈도우 시작 시 팔레트 표시]를 사용으로 설정하면, 이전에 팔레트를 숨긴 채 종료했더라도 팔레트가 표시되도록 변경되었습니다',
+            '메모 백업 위치가 네트워크 폴더일 때, 연결이 끊겨 있어도 메모 삭제, 설정 열기, 앱 종료가 지연되지 않도록 변경되었습니다',
+          ],
+        },
         // 2.5.1은 이번 판의 세 줄만 적는다(2026-11-11). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다. 셋째 줄은 고친 것이지만
         // 옛 문제가 아니라 지금의 동작으로 적었다.
         {
@@ -888,6 +899,16 @@ const dict = {
       notesOlder: 'Older update notes',
       notesNewer: 'Newer update notes',
       notes: [
+        // 2.6.0 - 국문 카드 주석과 같다. 이번 판부터 설정·메뉴 이름을 둥근 따옴표로 가른다(검수 - 2번 이름이 for로 끝나 문장과 이어 읽혔다).
+        {
+          version: '2.6.0',
+          items: [
+            "Choose “Save as image” from the sticker's right-click menu to save the whole note as a PNG and copy it to the clipboard",
+            'In Settings, set “Keep note backups for” to 30 days, 90 days or 1 year to have older backups deleted automatically',
+            'With “Show the palette at startup” turned on, the palette now appears when Windows starts, even if you last quit with it hidden',
+            "When the note backup folder is a network folder that can't be reached, deleting a note, opening Settings and quitting now go ahead without waiting",
+          ],
+        },
         // 2.5.1 - 국문 카드 주석과 같다. 1번은 검수에서 스티커를 주어로 앞에 두었다.
         {
           version: '2.5.1',
@@ -1422,6 +1443,16 @@ const dict = {
       bothApps: '.NET 8 デスクトップ ランタイムを一度インストールしておけば、軽量版が使えるようになり、別のアプリ Edgetree も小さなファイル1つで使えます。（ダウンロード容量が小さく、メモリも実際の使用量で表示されます）',
       smartscreenNote: '初回起動時に「WindowsによってPCが保護されました」と表示された場合は、[詳細情報] → [実行] を押してください。',
       notes: [
+        // 2.6.0 - 국문 카드 주석과 같다. 3번 `Windows の起動時に`는 검수에서 넣었다(일문 설정 이름은 `起動時に`뿐이다).
+        {
+          version: '2.6.0',
+          items: [
+            'ステッカーを右クリックして「画像として保存」を選ぶと、メモ全体を PNG で保存し、クリップボードにもコピーできるようになりました',
+            '設定の「メモのバックアップの保存期間」で30日・90日・1年を選ぶと、期間を過ぎたバックアップが自動で削除されるようになりました',
+            '「起動時にパレットを表示」をオンにしていれば、前回パレットを非表示にしたまま終了していても、Windows の起動時にパレットが表示されるようになりました',
+            'メモのバックアップ先のネットワークフォルダーに接続できないときも、メモの削除・設定画面の表示・アプリの終了が遅延なく行われるようになりました',
+          ],
+        },
         // 2.5.1 - 국문 카드 주석과 같다.
         {
           version: '2.5.1',
