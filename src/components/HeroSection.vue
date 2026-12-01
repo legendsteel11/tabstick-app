@@ -23,7 +23,7 @@ const APP_LANG_NAMES: Record<string, string> = { ko: '한국어', en: 'English',
 
 // 이름 앞의 국기(2026-12-01). 언어 줄이 한눈에 들어오고, 자기 언어를 글자보다 먼저 찾는다.
 // ⚠ 국기 이모지는 쓰지 않는다 - Windows의 Chrome·Edge는 국기 이모지를 그리지 못해 "KR" 같은 두 글자로 나온다(방문자 대부분이 Windows).
-//   그래서 public/flags의 SVG(flag-icons, MIT - 같은 폴더의 LICENSE)를 그림으로 넣는다.
+//   그래서 public/flags의 SVG(flag-icons, MIT - 같은 폴더의 LICENSE.txt)를 그림으로 넣는다.
 // ▣ 영어는 미국 국기다 - 앱 영문이 미국식 철자(color)다.
 // ▣ 국기만 두고 이름을 빼는 안도 견줘 봤다(2026-12-01) - 그러면 줄이 언어가 아니라 나라 목록으로 읽히고(English 자리가 미국 국기뿐),
 //   이름과 함께 두는 쪽으로 정했다.
