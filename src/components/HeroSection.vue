@@ -20,6 +20,14 @@ const heroSrc = computed(() => HERO[lang.value] ?? '/screenshots/hero-en.mp4')
 // 차례는 페이지마다 i18n의 hero.appLangs가 정한다. 이름마다 lang을 다는 이유는 둘이다: 한국어 페이지에서 日本語가
 // 한국어 글꼴의 한자 모양으로 그려지지 않게, 그리고 스크린리더가 각 이름을 그 언어 발음으로 읽게.
 const APP_LANG_NAMES: Record<string, string> = { ko: '한국어', en: 'English', ja: '日本語', pl: 'Polski' }
+
+// 이름 앞의 국기(2026-12-01). 언어 줄이 한눈에 들어오고, 자기 언어를 글자보다 먼저 찾는다.
+// ⚠ 국기 이모지는 쓰지 않는다 - Windows의 Chrome·Edge는 국기 이모지를 그리지 못해 "KR" 같은 두 글자로 나온다(방문자 대부분이 Windows).
+//   그래서 public/flags의 SVG(flag-icons, MIT - 같은 폴더의 LICENSE)를 그림으로 넣는다.
+// ▣ 영어는 미국 국기다 - 앱 영문이 미국식 철자(color)다.
+// ▣ 국기만 두고 이름을 빼는 안도 견줘 봤다(2026-12-01) - 그러면 줄이 언어가 아니라 나라 목록으로 읽히고(English 자리가 미국 국기뿐),
+//   이름과 함께 두는 쪽으로 정했다.
+const FLAGS: Record<string, string> = { ko: 'kr', en: 'us', ja: 'jp', pl: 'pl' }
 </script>
 
 <template>
@@ -51,7 +59,11 @@ const APP_LANG_NAMES: Record<string, string> = { ko: '한국어', en: 'English',
         <p class="langs">
           <template v-for="(code, i) in t.hero.appLangs" :key="code">
             <span v-if="i > 0" class="sep" aria-hidden="true">·</span>
-            <span :lang="code">{{ APP_LANG_NAMES[code] }}</span>
+            <span class="lang" :lang="code">
+              <!-- 이름이 곁에 있어 국기는 꾸밈이다 - alt를 비워 스크린리더가 이름을 두 번 읽지 않게 한다. -->
+              <img class="flag" :src="`/flags/${FLAGS[code]}.svg`" alt="" width="16" height="12" />
+              <span class="name">{{ APP_LANG_NAMES[code] }}</span>
+            </span>
           </template>
         </p>
       </div>
@@ -182,12 +194,32 @@ h1 {
   margin: 10px 0 0;
   font-size: 13.5px;
   color: var(--text-soft);
+}
+
+/* 흐림은 글자에만 준다(2026-12-01) - 줄 전체에 걸면 국기 색도 바래 보인다. 값은 예전 줄 전체(0.85)·점(0.85×0.6)과 같다. */
+.langs .name {
   opacity: 0.85;
 }
 
 .langs .sep {
   margin: 0 7px;
-  opacity: 0.6;
+  opacity: 0.51;
+}
+
+.langs .lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  vertical-align: middle;
+}
+
+/* 흰 바탕 국기(한국·일본·폴란드)가 밝은 배경에 묻히지 않게 아주 옅은 테두리를 두른다. */
+.langs .flag {
+  display: block;
+  width: 16px;
+  height: 12px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(27, 33, 41, 0.14);
 }
 
 /* 800에서 올렸다(2026-08-25). GIF 시절에는 1280으로 줄인 것을 쓰느라 크게 벌리면 흐려졌는데,
