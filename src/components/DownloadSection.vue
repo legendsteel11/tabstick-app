@@ -85,6 +85,13 @@ const noteAt = ref(0)
 
 const note = computed(() => notes.value[Math.min(noteAt.value, notes.value.length - 1)])
 
+// 굵게 세울 앞줄 수. 판에 `lead`를 적으면 그만큼, 안 적으면 첫 줄 하나다(예전 :first-child 규칙 그대로).
+// 2.6.1부터 둘을 세운다 - 대표 기능과, 쓰던 사람이 놓치면 안 되는 동작 변경. 앱 업데이트 창도 같은 줄을 굵게 그린다.
+const leadCount = computed(() => {
+  const n = note.value
+  return 'lead' in n ? n.lead : 1
+})
+
 // 자산명 규칙: TabStick-<fileVer>-win-x64-<...>. 베타 땐 파일명에만 b를 붙였고(1.0.0b),
 // 정식부터는 version과 같다.
 const fileVer = version
@@ -153,7 +160,7 @@ function trackDownload(build: 'setup' | 'portable' | 'light') {
         </div>
 
         <ul>
-          <li v-for="line in note.items" :key="line">{{ line }}</li>
+          <li v-for="(line, i) in note.items" :key="line" :class="{ lead: i < leadCount }">{{ line }}</li>
         </ul>
       </div>
 
@@ -455,8 +462,8 @@ function trackDownload(build: 'setup' | 'portable' | 'light') {
 
 /* 각 판의 첫 줄은 그 판을 대표하는 기능이다. 나머지와 같은 세기로 두면 목록에 묻힌다 -
    흐림만 걷고 한 눈금 굵혀, 훑어보는 눈이 먼저 걸리게 한다. 새 판을 적을 때도 대표
-   기능을 맨 위에 두면 이 규칙이 그대로 듣는다. */
-.notes li:first-child {
+   기능을 맨 위에 두면 이 규칙이 그대로 듣는다. 둘 이상 세울 판은 `lead`로 앞줄 수를 적는다(leadCount). */
+.notes li.lead {
   opacity: 1;
   font-weight: 600;
 }

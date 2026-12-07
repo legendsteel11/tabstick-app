@@ -266,9 +266,9 @@ const dict = {
       steps: [
         {
           // 2026-10-15(v2.5.0). 붙이는 길이 둘이라 단계도 둘로 나눴다 - 이 판부터 첫 길인 드래그가 먼저, 클릭해서 집기가 다음이다.
-          // "옆으로"는 창 스티커 몫이고(위아래로 끌면 자리만 옮긴다), 바탕화면 스티커도 옆으로 끌면 되므로 한 문장으로 둘 다 덮는다.
+          // "옆으로"는 2026-12-07(v2.6.1)에 세 언어에서 뺐다 - 창 스티커도 어느 쪽으로 끌든 떼어진다(위아래 이동은 메모 제목 줄). 2.5.0~2.6.0에는 창 스티커를 위아래로 끌면 자리만 옮겨서 "옆으로"가 필요했다.
           title: '드래그해서 붙이고 옮기기',
-          desc: '팔레트의 스티커를 원하는 프로그램 창이나 바탕화면으로 드래그해서 놓으면 바로 부착됩니다. 붙어 있는 스티커는 옆으로 드래그해서 다른 창이나 바탕화면, 팔레트로 옮길 수 있습니다. 드래그하는 중에는 Esc로 취소할 수 있습니다.',
+          desc: '팔레트의 스티커를 원하는 프로그램 창이나 바탕화면으로 드래그해서 놓으면 바로 부착됩니다. 붙어 있는 스티커는 드래그해서 다른 창이나 바탕화면, 팔레트로 옮길 수 있습니다. 드래그하는 중에는 Esc로 취소할 수 있습니다.',
         },
         {
           // 2026-09-14. 바탕화면 클릭은 이제 취소가 아니라 그 자리에 놓는 동작이라 취소 목록에서 뺐다.
@@ -337,6 +337,18 @@ const dict = {
       //   자리라 앞세울 것이 다르다. 앱은 새 판이 나오면 지난 판 줄을 아예 안 보여 주므로
       //   여기서 갈려도 두 화면이 나란히 놓일 일이 없다.
       notes: [
+        // 2.6.1은 이번 판의 네 줄만 적는다(2026-12-07). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다. 앞의 둘을 굵게 세운다(`lead: 2`) -
+        // 대표 기능인 투명 팔레트와, 쓰던 사람이 놓치면 안 되는 동작 변경. 랜딩 version이 2.6.1이 되기 전에는 안 보인다.
+        {
+          version: '2.6.1',
+          lead: 2,
+          items: [
+            '설정의 [팔레트 배경]에서 [투명]을 선택하면 팔레트를 투명하게 사용할 수 있습니다',
+            '창에 붙은 스티커는 어느 방향으로 드래그해도 분리되고, 위아래 위치는 메모 제목 줄을 드래그해서 이동하도록 변경되었습니다',
+            '설정의 [항상 창 상단에 붙이기]로 스티커가 창 상단에 붙도록 설정할 수 있습니다',
+            '작업 표시줄 위치를 변경하면 팔레트가 작업 표시줄과 겹치지 않는 위치로 이동하도록 변경되었습니다',
+          ],
+        },
         // 2.6.0은 이번 판의 네 줄만 적는다(2026-11-30). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다 - 첫 줄(굵게)이 새 기능인
         // 이미지로 저장이라 받을지 정하는 사람에게도 그대로 맞는다. 셋째·넷째 줄은 고친 것이지만 지금의 동작으로 적었다.
         {
@@ -847,7 +859,7 @@ const dict = {
         {
           // 2026-10-15(v2.5.0) - 국문과 같다. 검수를 거친 문장이다.
           title: 'Drag to attach and move',
-          desc: 'Drag a sticker from the palette onto the window you want or the desktop, and it attaches as soon as you drop it. To move an attached sticker, drag it sideways onto another window, the desktop or the palette. Press Esc while dragging to cancel.',
+          desc: 'Drag a sticker from the palette onto the window you want or the desktop, and it attaches as soon as you drop it. To move an attached sticker, drag it onto another window, the desktop or the palette. Press Esc while dragging to cancel.',
         },
         {
           // 2026-09-14. 바탕화면 클릭은 이제 놓는 동작이라 취소 목록에서 뺐다(국문과 같다).
@@ -898,6 +910,17 @@ const dict = {
       notesOlder: 'Older update notes',
       notesNewer: 'Newer update notes',
       notes: [
+        // 2.6.1 - 국문 카드 주석과 같다.
+        {
+          version: '2.6.1',
+          lead: 2,
+          items: [
+            'In Settings, set “Palette background” to “Transparent” to make the palette see-through',
+            "A sticker on a window now detaches when dragged in any direction; to move stickers up or down, drag the note's title row",
+            'Turn on “Always attach at the top of the window” in Settings to have stickers attach at the top of the window',
+            "When you move the taskbar, the palette now moves to a spot the taskbar doesn't cover",
+          ],
+        },
         // 2.6.0 - 국문 카드 주석과 같다. 이번 판부터 설정·메뉴 이름을 둥근 따옴표로 가른다(검수 - 2번 이름이 for로 끝나 문장과 이어 읽혔다).
         {
           version: '2.6.0',
@@ -1390,7 +1413,7 @@ const dict = {
           // 2026-10-15(v2.5.0) - 국문과 같다. 검수를 거친 문장이고, 끝 문장은 아래 단계의 `Escでいつでも取り消せます`와 맞춰
           // `取り消せます`로, 페이지의 다른 문장처럼 `Escで`를 붙여 적는다.
           title: 'ドラッグして貼る・移す',
-          desc: 'パレットのステッカーを、貼りたいウィンドウやデスクトップへドラッグ＆ドロップすると、そのまま貼れます。貼ってあるステッカーは、横にドラッグして別のウィンドウやデスクトップ、パレットへ移せます。ドラッグ中はEscで取り消せます。',
+          desc: 'パレットのステッカーを、貼りたいウィンドウやデスクトップへドラッグ＆ドロップすると、そのまま貼れます。貼ってあるステッカーは、ドラッグして別のウィンドウやデスクトップ、パレットへ移せます。ドラッグ中はEscで取り消せます。',
         },
         {
           // 2026-09-14. 데스크톱 클릭은 이제 놓는 동작이라 취소 목록에서 뺐다(국문과 같다).
@@ -1445,6 +1468,17 @@ const dict = {
       bothApps: '.NET 8 デスクトップ ランタイムを一度インストールしておけば、軽量版が使えるようになり、別のアプリ Edgetree も小さなファイル1つで使えます。（ダウンロード容量が小さく、メモリも実際の使用量で表示されます）',
       smartscreenNote: '初回起動時に「WindowsによってPCが保護されました」と表示された場合は、[詳細情報] → [実行] を押してください。',
       notes: [
+        // 2.6.1 - 국문 카드 주석과 같다.
+        {
+          version: '2.6.1',
+          lead: 2,
+          items: [
+            '設定の「パレットの背景」で「透明」を選ぶと、パレットを透明にして使えるようになりました',
+            'ウィンドウに貼ったステッカーはどの方向にドラッグしても外れ、上下の位置はメモのタイトル行をドラッグして移動するように変更されました',
+            '設定の「常にウィンドウの上端に貼る」で、ステッカーがウィンドウの上端に貼られるように設定できるようになりました',
+            'タスクバーの位置を変えると、パレットがタスクバーと重ならない位置へ移動するようになりました',
+          ],
+        },
         // 2.6.0 - 국문 카드 주석과 같다. 3번 `Windows の起動時に`는 검수에서 넣었다(일문 설정 이름은 `起動時に`뿐이다).
         {
           version: '2.6.0',
