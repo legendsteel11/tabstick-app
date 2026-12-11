@@ -248,10 +248,11 @@ const dict = {
         // 2026-08-03에 들어왔다. '편집 기능'(우클릭으로 기호·구분선 입력)이 있던 자리인데,
         // 그 카드가 말하던 것을 이 카드가 넓혀서 담는다 - 둘을 나란히 두면 사용자 눈에는
         // 같은 얘기가 두 번이다.
-        { title: '목록과 체크박스', desc: '여러 줄을 선택해 기호를 누르면 각 줄 앞에 붙습니다. 할 일에는 체크박스를 달아 Ctrl+클릭으로 사용하세요.' },
+        // ▣ 2026-12-11(v3.0.0) 가운데 문장(기호 사이 빈 줄)을 더했다 - 기본이 꺼진 설정이라 알리는 자리를 카드 하나에 둔다.
+        { title: '목록과 체크박스', desc: '여러 줄을 선택해 기호를 누르면 각 줄 앞에 붙습니다. 설정에서 [기호 사이 빈 줄]을 사용하면 항목 사이에 빈 줄을 자동으로 추가할 수 있습니다. 할 일에는 체크박스를 달아 Ctrl+클릭으로 사용하세요.' },
         // ▣ 2026-12-11(v3.0.0) '메모 색 만들기' → '메모 스타일 만들기' - 프리셋이 글자 크기·굵기·행 간격·투명도까지 갖게 되어 제목이 좁아졌다.
         //   새로 쓴 문장이라 문체 규칙의 어미(`~할 수 있습니다`)를 따른다(옛 `바꿔 보세요`는 권유형).
-        { title: '메모 스타일 만들기', desc: '메모지 색과 글자 모양을 프리셋으로 만들어 두고 언제든지 선택해 사용할 수 있습니다. 여섯 칸마다 배경색과 글자색, 글자 크기와 굵기, 행 간격, 투명도를 지정할 수 있습니다.' },
+        { title: '메모 스타일 만들기', desc: '메모지 색과 글자 모양을 프리셋으로 만들어 두고 언제든지 선택해 사용할 수 있습니다. 여섯 칸마다 배경색과 글자색, 글자 크기와 굵기, 행 간격, 투명도, 테두리 유무를 지정할 수 있습니다.' },
         { title: '스티커 찾기', desc: '팔레트에서 떠난 스티커를 추적하고 회수할 수 있습니다.' },
         // 2026-08-18. 원래 '자동 시작' 바로 앞에 세웠다 - 부팅으로 시작하면 트레이에서 뜨므로 두 칸이 이어 읽히게.
         // ▣ 2026-11-30(v2.6.0)에 '자동 시작' 카드를 뺐다 - 설정 한 줄이라 기능 카드로 세울 만하지 않다. 팔레트를 숨겨도 트레이에
@@ -362,11 +363,13 @@ const dict = {
             '설정이 [크기], [스티커], [메모], [팔레트], [일반] 탭으로 구분되고, 일부 항목은 이름 옆의 [?]를 클릭해 설명을 확인할 수 있도록 변경되었습니다',
             '스티커 우클릭 메뉴의 [인쇄]로 메모를 미리보기로 확인한 후 인쇄하거나 PDF로 저장할 수 있습니다',
             '[프리셋 설정]에서 글자 크기, 글자 굵기, 행 간격과 메모 배경 불투명도를 지정할 수 있으며, 글자 기본값은 설정 대신 프리셋에서 지정하고 프리셋을 적용하면 글자 모양도 함께 적용되도록 변경되었습니다',
+            '메모 테두리는 설정 대신 [프리셋 설정]에서 프리셋마다 지정하도록 변경되었습니다',
             '설정의 [스티커] 탭에서 [항상 창 상단에 붙이기]를 사용으로 설정하면 스티커가 없는 창에서는 스티커를 창 상단과 정렬하여 붙일 수 있습니다',
             '설정의 [메모] 탭에서 [백업]을 사용하지 않도록 설정하거나, [백업 전체 삭제]로 저장된 백업을 한 번에 삭제할 수 있습니다',
             '설정의 [메모] 탭에서 [수정 시각 표시]를 사용으로 설정하면 메모 하단에서 마지막 수정 시각을 확인할 수 있습니다',
             '설정의 [메모] 탭에서 [기호 사이 빈 줄]을 사용으로 설정하면 여러 줄에 기호를 적용할 때 이미 빈 줄이 있는 곳을 제외하고 항목 사이에 빈 줄을 추가할 수 있습니다',
             '[제목 입력]에서 [시계]를 사용 중일 때도 [현재 시간]을 바로 클릭할 수 있도록 변경되었습니다',
+            '설정의 [메모] 탭에서 [제목 줄]을 [감추기](이전 [제목 있을 때만])로 설정하면 입력한 제목은 그대로 두고 화면과 인쇄, 이미지 저장, 툴팁에서 제목을 표시하지 않도록 변경되었습니다',
             '실수로 앱을 종료하지 않도록 [앱 종료]는 스티커 우클릭 메뉴 대신 팔레트 빈 공간이나 트레이 아이콘의 우클릭 메뉴에서 선택하도록 변경되었습니다',
             '설정의 [크기] 탭에서 [스티커 크기]와 [팔레트 크기]를 같은 값으로 설정하면 창에 붙은 스티커가 팔레트의 스티커와 같은 크기로 표시되도록 변경되었습니다',
             '작업 표시줄 위치를 변경하면 팔레트가 작업 표시줄과 겹치지 않는 위치로 이동하도록 변경되었습니다',
@@ -885,9 +888,9 @@ const dict = {
         // 2026-12-11(v3.0.0) 제목에 인쇄를 더하고 한 문장 - 메뉴 라벨은 그대로 `Save as image`·`Print`다.
         { title: 'Save as image and print', desc: 'Save a whole note as a PNG from the sticker’s right-click menu. It’s copied to the clipboard too, ready to paste into a chat or send to your phone. Choose “Print” to preview the note, then print it or save it as a PDF.' },
         // ▣ 사용방법 3단계와 겹치던 절차 설명을 걷고 쓰임 쪽으로 돌렸다(2026-08-18 검수).
-        { title: 'Lists and checkboxes', desc: 'Put a bullet or a dash at the head of your lines, and give a to-do a checkbox you can tick with Ctrl+click.' },
+        { title: 'Lists and checkboxes', desc: 'Put a bullet or a dash at the head of your lines, and turn on “Blank line between markers” in Settings to space the items out automatically. Give a to-do a checkbox you can tick with Ctrl+click.' },
         // 2026-12-11(v3.0.0) 'Save your own colors' → 'Save your own styles'(국문 '메모 스타일 만들기'와 짝).
-        { title: 'Save your own styles', desc: 'Save a background color, text color, text size and weight, line spacing and opacity in each of the six slots as presets, ready to pick whenever you want.' },
+        { title: 'Save your own styles', desc: 'Save a background color, text color, text size and weight, line spacing and opacity, with or without a border, in each of the six slots as presets, ready to pick whenever you want.' },
         // 'has left the palette'는 스티커가 스스로 나간 것으로 읽혔다(2026-08-18 검수).
         { title: 'Find a sticker', desc: 'Track down a sticker that’s out on a window and bring it back to the palette.' },
         // 국문 '트레이 메뉴'와 짝. 'Start with Windows' 카드는 2026-11-30에 뺐다(국문 주석).
@@ -967,11 +970,13 @@ const dict = {
             'Settings are now organized into Size, Sticker, Note, Palette and General tabs, and clicking the “?” beside some settings explains what they do',
             "Choose “Print” from the sticker's right-click menu to preview a note, then print it or save it as a PDF",
             'In “Edit preset”, you can now set text size and weight, line spacing and note background opacity; the default text style has moved from Settings into the presets, and applying a preset now applies its text style too',
+            'The note border is now set for each preset in “Edit preset” instead of in Settings',
             "Turn on “Always attach at the top of the window” in the Sticker tab of Settings so a sticker on a window with no stickers yet lines up with the window's top edge",
             'In the Note tab of Settings, you can now turn “Backups” off or remove every saved backup at once with “Delete all backups”',
             'Turn on “Show edit time” in the Note tab of Settings to see at the bottom of a note when it was last edited',
             'Turn on “Blank line between markers” in the Note tab of Settings to add a blank line between items when you put markers on several lines, except where one is already there',
             'In the “Title” window, you can click “Now” even while “Clock” is on, without turning the clock off first',
+            "Setting “Title row” to “Hide” (formerly “Only when titled”) in the Note tab of Settings now keeps a note's title but hides it on screen and leaves it out of printouts, saved images and tooltips",
             "“Quit TabStick” has been removed from the sticker's right-click menu so it can't be clicked by accident; to quit, right-click an empty spot on the palette or the tray icon",
             'When “Sticker size” and “Palette size” in the Size tab of Settings are set to the same percentage, stickers on windows are now the same size as those on the palette',
             "When you move the taskbar, the palette now moves to a spot the taskbar doesn't cover",
@@ -1452,12 +1457,12 @@ const dict = {
         },
         {
           title: 'リストとチェックボックス',
-          desc: '複数の行を選んで記号を押すと、各行の先頭に付きます。やることリストにはチェックボックスを付けて、Ctrl+クリックでチェックを付け外しできます。',
+          desc: '複数の行を選んで記号を押すと、各行の先頭に付きます。設定で「記号の間に空行」をオンにすると、項目の間に空行を自動で入れられます。やることリストにはチェックボックスを付けて、Ctrl+クリックでチェックを付け外しできます。',
         },
         // 2026-12-11(v3.0.0) 'メモの色づくり' → 'メモのスタイルづくり'(국문 '메모 스타일 만들기'와 짝, 검수 문안).
         {
           title: 'メモのスタイルづくり',
-          desc: 'メモの色や文字を、お好みで設定してみてください。6つの枠それぞれに背景色・文字色・文字サイズと太さ・行間・透明度をプリセットとして作っておき、いつでも選んで使えます。',
+          desc: 'メモの色や文字を、お好みで設定してみてください。6つの枠それぞれに背景色・文字色・文字サイズと太さ・行間・透明度・枠線の有無をプリセットとして作っておき、いつでも選んで使えます。',
         },
         {
           title: 'ステッカー探し',
@@ -1553,11 +1558,13 @@ const dict = {
             '設定が「サイズ」「ステッカー」「メモ」「パレット」「一般」のタブに分かれ、一部の項目名の横にある「?」をクリックすると説明を確認できるようになりました',
             'ステッカーを右クリックして「印刷」を選ぶと、メモをプレビューで確認してから印刷したり、PDFとして保存したりできるようになりました',
             '「プリセット」で文字サイズ・文字の太さ・行間とメモの背景の不透明度を指定できるようになり、文字の既定値は設定ではなくプリセットで指定し、プリセットを適用すると文字の見た目も一緒に適用されるように変更されました',
+            'メモの枠線は、設定ではなく「プリセット」でプリセットごとに指定するように変更されました',
             '設定の「ステッカー」タブで「常にウィンドウの上端に貼る」をオンにすると、ステッカーのないウィンドウではステッカーがウィンドウの上端にそろえて貼られるようになりました',
             '設定の「メモ」タブで「バックアップ」をオフにしたり、「バックアップをすべて削除」で保存済みのバックアップをまとめて削除したりできるようになりました',
             '設定の「メモ」タブで「更新時刻を表示」をオンにすると、メモの下部で最後に編集した時刻を確認できるようになりました',
             '設定の「メモ」タブで「記号の間に空行」をオンにすると、複数行に記号を付けるときに、すでに空行がある箇所を除いて項目の間へ空行を入れられるようになりました',
             '「タイトル」で「時計」を使っているときも、「現在時刻」をそのまま押せるようになりました',
+            '設定の「メモ」タブで「タイトル行」を「非表示」（旧「タイトルがあるときだけ」）にすると、入力したタイトルは残したまま、画面・印刷・画像の保存・ツールチップでタイトルが表示されないように変更されました',
             '誤って終了しないよう、ステッカーの右クリックメニューから「TabStickを終了」が削除され、終了はパレットの空いている部分かトレイアイコンの右クリックメニューから選ぶように変更されました',
             '設定の「サイズ」タブで「ステッカーサイズ」と「パレットサイズ」を同じ値にすると、ウィンドウに貼ったステッカーがパレットのステッカーと同じ大きさで表示されるように変更されました',
             'タスクバーの位置を変えると、パレットがタスクバーと重ならない位置へ移動するようになりました',
