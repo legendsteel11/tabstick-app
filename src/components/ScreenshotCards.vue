@@ -24,12 +24,15 @@ import StickerIcon from './StickerIcon.vue'
 // 3열이라 아홉이면 마지막 줄이 꽉 찬다(여덟일 때는 한 칸이 비어 있었다).
 // 2026-08-25에 한국어 아홉 장을 새로 찍어 갈아 끼웠다. 이름과 자리가 그대로 맞는다(nsc-01이
 // 첫 카드). 예전 배열은 spc-07, spc-01, spc-02… 순이라 번호와 자리가 어긋나 있었다.
-const KO = ['nsc-01.webp', 'nsc-02.webp', 'nsc-03.webp', 'nsc-04.webp', 'nsc-05.webp', 'nsc-06.webp', 'nsc-07.webp', 'nsc-08.webp', 'nsc-09.webp']
-const EN = ['nsc-01.webp', 'nsc-en-02.webp', 'nsc-en-03.webp', 'nsc-en-04.webp', 'nsc-en-05.webp', 'nsc-en-06.webp', 'nsc-en-07.webp', 'nsc-en-08.webp', 'nsc-en-09.webp']
+// 2026-12-11(v3.0.0): 첫 카드(창 전환, nsc-01)를 빼고 맨 끝에 투명 팔레트(nsc-10)를 더했다 - 여전히 아홉 칸이라 3열에 꽉 찬다.
+//   nsc-10은 FHD 바탕화면을 1440x810(16:9)으로 잘라 팔레트가 카드에서 조금 크게 보이게 했다. 앱 글자가 없어 세 언어가 함께 쓴다.
+//   nsc-01 파일은 남겨 둔다(지난 이력·되살릴 때).
+const KO = ['nsc-02.webp', 'nsc-03.webp', 'nsc-04.webp', 'nsc-05.webp', 'nsc-06.webp', 'nsc-07.webp', 'nsc-08.webp', 'nsc-09.webp', 'nsc-10.webp']
+const EN = ['nsc-en-02.webp', 'nsc-en-03.webp', 'nsc-en-04.webp', 'nsc-en-05.webp', 'nsc-en-06.webp', 'nsc-en-07.webp', 'nsc-en-08.webp', 'nsc-en-09.webp', 'nsc-10.webp']
 
-// 영어·일본어도 2026-08-25에 같은 구성으로 찍었다. **첫 칸은 세 언어가 함께 쓴다** - 메모가
-// 접힌 채 스티커만 보이는 컷이라 앱 글자가 나오지 않아 언어를 타지 않는다.
-const JA = ['nsc-01.webp', 'nsc-ja-02.webp', 'nsc-ja-03.webp', 'nsc-ja-04.webp', 'nsc-ja-05.webp', 'nsc-ja-06.webp', 'nsc-ja-07.webp', 'nsc-ja-08.webp', 'nsc-ja-09.webp']
+// 영어·일본어도 2026-08-25에 같은 구성으로 찍었다. 공용 칸(옛 첫 칸 nsc-01, 지금 끝 칸 nsc-10)은 앱 글자가 나오지 않아
+// 언어를 타지 않는다.
+const JA = ['nsc-ja-02.webp', 'nsc-ja-03.webp', 'nsc-ja-04.webp', 'nsc-ja-05.webp', 'nsc-ja-06.webp', 'nsc-ja-07.webp', 'nsc-ja-08.webp', 'nsc-ja-09.webp', 'nsc-10.webp']
 
 const shots = computed(() =>
   lang.value === 'ko' ? KO : lang.value === 'ja' ? JA : EN,

@@ -156,19 +156,17 @@ const dict = {
     screenshots: {
       title: '특징',
       items: [
-        // 2026-07-27 추가. 실사용자가 발견해서 알려준 쓰임새인데 어디에도 안 적혀 있었다 -
-        // 나머지 카드는 전부 "메모가 창을 따라간다"인 반면 이건 "창이 메모를 따라온다"다.
-        {
-          title: '겹친 창도 스티커 한 번으로-',
-          desc: '창을 여러 개 띄워 두어도, 스티커를 누르면 그 창이 바로 앞으로 나옵니다. 작업 표시줄에서 비슷한 아이콘을 뒤질 필요 없이 색으로 찾으세요.',
-        },
+        // ✘ 2026-12-11(v3.0.0) 첫 카드 '겹친 창도 스티커 한 번으로-'(창 전환, 그림 nsc-01)를 뺐다. 나머지 여덟이 한 칸씩
+        //   앞으로 오고, 투명 팔레트 카드가 맨 끝(아홉째)에 들어왔다. 창 전환은 사용방법·도움말에 남아 있다.
         {
           // 2026-09-14 제목 교체. 바탕화면에 놓은 스티커는 창을 따라가지 않으므로 '모든 스티커'가
           // 틀린 말이 됐다. 본문 첫머리에도 '창에 붙인 스티커는'을 세운다.
           title: '스티커를 창에 부착-',
           // '팔레트로 돌아온다'만으로는 스티커만 돌아오고 글은 날아간 것으로 읽힐 수 있어
           // 한 줄 더한다(2026-07-28). 앞 문장에 '종료'가 이미 있어 뒤는 '닫아도'로 받는다.
-          desc: '창에 붙인 스티커는 창과 같이 움직이고, 창과 함께 최소화되고, 창이 종료되면 팔레트로 돌아옵니다. 실수로 닫았더라도 쓰던 내용은 그대로 남아 있습니다.',
+          // 2026-12-11(v3.0.0) 끝 문장 - 바탕화면에 단독으로 쓰는 길(검수 문안). 기타기능 '창과 분리하여 단독 사용'이
+          //   자세히 말하고 여기는 소개다 - `단독`이 두 카드를 잇는다.
+          desc: '창에 붙인 스티커는 창과 같이 움직이고, 창과 함께 최소화되고, 창이 종료되면 팔레트로 돌아옵니다. 실수로 닫았더라도 쓰던 내용은 그대로 남아 있습니다. 창에 붙이지 않고 바탕화면에 놓으면 일반 메모지처럼 단독으로 사용할 수 있습니다.',
         },
         {
           title: '단 9개의 스티커로 관리-',
@@ -197,7 +195,8 @@ const dict = {
         // 일곱 번째라 3열 마지막 줄에 홀로 서고 두 칸이 빈다.
         {
           title: '원하는 메모색, 글자색으로-',
-          desc: '원하는 메모색, 글자색으로 마음껏 미리 정해두고 사용할 수 있습니다.',
+          // 2026-12-11(v3.0.0) 끝 문장 - 프리셋 종이 불투명도(10%까지). `조정`은 방향을 말하지 않아 앱 라벨(`불투명도`)과 부딪히지 않는다.
+          desc: '원하는 메모색, 글자색으로 마음껏 미리 정해두고 사용할 수 있습니다. 메모 배경의 투명도를 조정해 뒤에 있는 창이 보이도록 할 수도 있습니다.',
         },
         // 2026-08-05 추가(v1.2.0). 캡처는 장 보는 페이지에 붙은 메모라, 무엇에 쓰는지가
         // 문장보다 그림에서 먼저 읽힌다.
@@ -210,6 +209,12 @@ const dict = {
         {
           title: '메모에 간단한 이미지를-',
           desc: '메모 하단에 이미지를 배경으로 넣을 수 있습니다. 원하는 이미지 파일을 선택하고, 크기와 투명도, 배치를 조정할 수 있습니다.',
+        },
+        // 2026-12-11 추가(v3.0.0, 맨 끝 자리). 그림은 FHD 바탕화면에 팔레트 여러 모양을 둔 것(nsc-10, 1440x810으로 잘라 세 언어 공용 -
+        // 앱 글자가 안 나온다). 미니 팔레트는 따로 카드를 세우지 않고 여기 끝 문장으로 받는다.
+        {
+          title: '팔레트는 가볍게, 투명하게-',
+          desc: '팔레트 배경을 투명하게 설정하면 스티커만 화면에 떠 있는 것처럼 사용할 수 있습니다. 투명도는 원하는 만큼 조정할 수 있고, 미니 팔레트로 스티커 하나만 표시할 수도 있습니다.',
         },
         // '편리한 앱 메뉴' 카드는 2026-07-27에 뺐다. 관리 화면이 있다는 얘기라 어느 앱에나
         // 있는 것이고, 받을 이유를 만드는 힘이 여섯 중 제일 약했다. 캡처 spc-06은
@@ -238,19 +243,24 @@ const dict = {
         { title: '파일로 내보내기', desc: '스티커 관리에서 아홉 개의 메모를 한자리에서 확인하고, TXT나 CSV 파일로 내보낼 수 있습니다.' },
         // 2026-11-30(v2.6.0). '자동 시작' 카드 자리를 받았다(카드 수 12 그대로). 앞 칸(파일로 내보내기)과 같은 '내가 꺼내 가는 것'이라
         // 그 바로 뒤에 둔다. 제목은 메뉴 이름(`이미지로 저장`) 그대로다 - 카드를 읽고 메뉴에서 같은 말을 찾는다.
-        { title: '이미지로 저장', desc: '스티커 우클릭 메뉴에서 메모 전체를 PNG 이미지로 저장할 수 있습니다. 클립보드에도 함께 복사되어 메신저에 바로 붙여 넣거나 휴대폰으로 보낼 수 있습니다.' },
+        // ▣ 2026-12-11(v3.0.0) 제목 '이미지로 저장 및 인쇄' + 인쇄 한 문장. 국문 메뉴는 이제 `저장-이미지`·`인쇄`라 제목이 메뉴 이름 그대로는 아니다.
+        { title: '이미지로 저장 및 인쇄', desc: '스티커 우클릭 메뉴에서 메모 전체를 PNG 이미지로 저장할 수 있습니다. 클립보드에도 함께 복사되어 메신저에 바로 붙여 넣거나 휴대폰으로 보낼 수 있습니다. 인쇄를 선택하면 미리보기로 확인한 후 인쇄하거나 PDF로 저장할 수 있습니다.' },
         // 2026-08-03에 들어왔다. '편집 기능'(우클릭으로 기호·구분선 입력)이 있던 자리인데,
         // 그 카드가 말하던 것을 이 카드가 넓혀서 담는다 - 둘을 나란히 두면 사용자 눈에는
         // 같은 얘기가 두 번이다.
         { title: '목록과 체크박스', desc: '여러 줄을 선택해 기호를 누르면 각 줄 앞에 붙습니다. 할 일에는 체크박스를 달아 Ctrl+클릭으로 사용하세요.' },
-        { title: '메모 색 만들기', desc: '메모지 색을 취향대로 바꿔 보세요. 여섯 칸마다 배경색과 글자 색을 프리셋으로 만들고 언제든지 선택해 사용할 수 있습니다.' },
+        // ▣ 2026-12-11(v3.0.0) '메모 색 만들기' → '메모 스타일 만들기' - 프리셋이 글자 크기·굵기·행 간격·투명도까지 갖게 되어 제목이 좁아졌다.
+        //   새로 쓴 문장이라 문체 규칙의 어미(`~할 수 있습니다`)를 따른다(옛 `바꿔 보세요`는 권유형).
+        { title: '메모 스타일 만들기', desc: '메모지 색과 글자 모양을 프리셋으로 만들어 두고 언제든지 선택해 사용할 수 있습니다. 여섯 칸마다 배경색과 글자색, 글자 크기와 굵기, 행 간격, 투명도를 지정할 수 있습니다.' },
         { title: '스티커 찾기', desc: '팔레트에서 떠난 스티커를 추적하고 회수할 수 있습니다.' },
         // 2026-08-18. 원래 '자동 시작' 바로 앞에 세웠다 - 부팅으로 시작하면 트레이에서 뜨므로 두 칸이 이어 읽히게.
         // ▣ 2026-11-30(v2.6.0)에 '자동 시작' 카드를 뺐다 - 설정 한 줄이라 기능 카드로 세울 만하지 않다. 팔레트를 숨겨도 트레이에
         //   남는다는 것은 아래 '트레이 메뉴' 카드가 말한다. 그 자리는 '이미지로 저장'이 받았다(파일로 내보내기 뒤).
         // 2026-08-25에 특징 카드에서 내려온 항목. 문장은 그때 것 그대로다. 카드 한 자리를
         // 내주기에는 약하다고 보았을 뿐, 기능이 없어진 것이 아니라 설명이 사라지면 안 된다.
-        { title: '팔레트 모양과 크기', desc: '기본형, 가로형, 세로형, 그리고 크기를 취향대로 선택하세요. 팔레트는 트레이 메뉴에서 언제든지 다시 불러올 수 있습니다.' },
+        // ▣ 2026-12-11(v3.0.0) 미니 팔레트 한 문장. 미니는 모양 선택지가 아니라 따로 켜는 설정이라(켜는 동안 모양 줄이 흐려진다) 모양 목록에
+        //   끼우지 않고 문장을 나눴다. 첫 문장은 새로 쓴 것이라 권유형(`선택하세요`)을 규칙 어미로.
+        { title: '팔레트 모양과 크기', desc: '기본형, 가로형, 세로형 중에서 모양을 선택하고 크기도 취향대로 조정할 수 있습니다. 미니 팔레트를 사용하면 스티커 하나만 표시할 수도 있습니다. 팔레트는 트레이 메뉴에서 언제든지 다시 불러올 수 있습니다.' },
         { title: '트레이 메뉴', desc: '팔레트를 숨겨도 트레이 아이콘은 그대로 남습니다. 우클릭하면 팔레트와 같은 색이 표시되어 스티커를 바로 집을 수 있고, 전체 잠금과 스티커 관리도 여기에 있습니다.' },
         // 2026-10-11(v2.4.1 폴란드어). 열두 칸째라 3열에 정확히 떨어진다. 본문의 언어 이름은 **읽는 사람의 언어로** 적는다 -
         // 문장 안에 못 읽는 글자가 끼면 무엇이 지원되는지 안 읽힌다(그 언어 글자로 적는 것은 히어로 줄의 몫이다).
@@ -294,7 +304,9 @@ const dict = {
         },
         {
           title: '스티커 관리와 설정',
-          desc: '팔레트의 ••• 버튼을 누르면 스티커 관리가 열립니다. 트레이 메뉴에서도 열 수 있습니다. 아홉 메모의 내용을 한자리에서 보고, 파일로 내보내거나 삭제할 수 있습니다. 설정에서는 팔레트 모양, 앱·스티커 크기, 글자 크기와 줄 간격, 메모지 색, 다크/라이트, 언어를 바꿉니다.',
+          // 2026-12-11(v3.0.0) 끝 문장 - 글자 기본값이 설정에서 프리셋으로 옮겨 가 옛 문장이 틀린 말이 됐다. 프리셋은 설정 `메모` 탭에서도
+          //   편집된다. `?`는 일부 항목에만 있다.
+          desc: '팔레트의 ••• 버튼을 누르면 스티커 관리가 열립니다. 트레이 메뉴에서도 열 수 있습니다. 아홉 메모의 내용을 한자리에서 보고, 파일로 내보내거나 삭제할 수 있습니다. 설정에서는 팔레트 모양, 앱·스티커 크기, 메모 프리셋(색과 글자), 다크/라이트, 언어를 변경할 수 있고, 일부 항목은 옆의 ?를 클릭해 설명을 확인할 수 있습니다.',
         },
       ],
     },
@@ -337,16 +349,29 @@ const dict = {
       //   자리라 앞세울 것이 다르다. 앱은 새 판이 나오면 지난 판 줄을 아예 안 보여 주므로
       //   여기서 갈려도 두 화면이 나란히 놓일 일이 없다.
       notes: [
-        // 2.6.1은 이번 판의 네 줄만 적는다(2026-12-07). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다. 앞의 둘을 굵게 세운다(`lead: 2`) -
-        // 대표 기능인 투명 팔레트와, 쓰던 사람이 놓치면 안 되는 동작 변경. 랜딩 version이 2.6.1이 되기 전에는 안 보인다.
+        // 3.0.0은 열여섯 줄이다(2026-12-11, 검수 문안). 나오지 않은 2.6.1의 네 줄을 합쳤다. 문장은 앱(EdgeIndex/WhatsNew.cs)과 같고
+        // **차례만 다르다** - 앱 창은 쓰던 사람이 놓치면 안 되는 드래그 분리가 첫 줄, 여기는 받을지 정하는 사람이 보는 자리라 새 기능
+        // (미니 팔레트·투명 팔레트)이 먼저다. 앞의 셋을 굵게 세운다(`lead: 3`). 저장 메뉴 이름 변경은 GitHub 노트에만 있다.
         {
-          version: '2.6.1',
-          lead: 2,
+          version: '3.0.0',
+          lead: 3,
           items: [
-            '설정의 [팔레트 배경]에서 [투명]을 선택하면 팔레트를 투명하게 사용할 수 있습니다',
-            '창에 붙은 스티커는 어느 방향으로 드래그해도 분리되고, 위아래 위치는 메모 제목 줄을 드래그해서 이동하도록 변경되었습니다',
-            '설정의 [항상 창 상단에 붙이기]로 스티커가 창 상단에 붙도록 설정할 수 있습니다',
+            '설정의 [팔레트] 탭에서 [미니 팔레트]를 사용으로 설정하면 팔레트에 스티커 하나와 앱 메뉴 버튼만 표시되며, 마우스 휠이나 우클릭으로 스티커를 변경할 수 있습니다',
+            '설정의 [팔레트] 탭에서 [배경 불투명도]를 낮추면 팔레트를 투명하게 사용할 수 있고, [테두리 항상 표시]로 투명한 팔레트의 테두리를 계속 표시할 수 있습니다',
+            '창에 붙은 스티커는 어느 방향으로 드래그해도 분리되고, 위아래 위치는 메모 제목 줄을, 제목을 사용하지 않을 때는 상단 핸들을 드래그해서 이동하도록 변경되었습니다',
+            '설정이 [크기], [스티커], [메모], [팔레트], [일반] 탭으로 구분되고, 일부 항목은 이름 옆의 [?]를 클릭해 설명을 확인할 수 있도록 변경되었습니다',
+            '스티커 우클릭 메뉴의 [인쇄]로 메모를 미리보기로 확인한 후 인쇄하거나 PDF로 저장할 수 있습니다',
+            '[프리셋 설정]에서 글자 크기, 글자 굵기, 행 간격과 메모 배경 불투명도를 지정할 수 있으며, 글자 기본값은 설정 대신 프리셋에서 지정하고 프리셋을 적용하면 글자 모양도 함께 적용되도록 변경되었습니다',
+            '설정의 [스티커] 탭에서 [항상 창 상단에 붙이기]를 사용으로 설정하면 스티커가 없는 창에서는 스티커를 창 상단과 정렬하여 붙일 수 있습니다',
+            '설정의 [메모] 탭에서 [백업]을 사용하지 않도록 설정하거나, [백업 전체 삭제]로 저장된 백업을 한 번에 삭제할 수 있습니다',
+            '설정의 [메모] 탭에서 [수정 시각 표시]를 사용으로 설정하면 메모 하단에서 마지막 수정 시각을 확인할 수 있습니다',
+            '설정의 [메모] 탭에서 [기호 사이 빈 줄]을 사용으로 설정하면 여러 줄에 기호를 적용할 때 이미 빈 줄이 있는 곳을 제외하고 항목 사이에 빈 줄을 추가할 수 있습니다',
+            '[제목 입력]에서 [시계]를 사용 중일 때도 [현재 시간]을 바로 클릭할 수 있도록 변경되었습니다',
+            '실수로 앱을 종료하지 않도록 [앱 종료]는 스티커 우클릭 메뉴 대신 팔레트 빈 공간이나 트레이 아이콘의 우클릭 메뉴에서 선택하도록 변경되었습니다',
+            '설정의 [크기] 탭에서 [스티커 크기]와 [팔레트 크기]를 같은 값으로 설정하면 창에 붙은 스티커가 팔레트의 스티커와 같은 크기로 표시되도록 변경되었습니다',
             '작업 표시줄 위치를 변경하면 팔레트가 작업 표시줄과 겹치지 않는 위치로 이동하도록 변경되었습니다',
+            '스티커 붙이기를 취소하거나 실행 중인 앱을 다시 실행할 때 트레이 알림이 표시되지 않도록 변경되었습니다',
+            '메모 스크롤바 색이 메모 글자색을 따르도록 변경되었습니다',
           ],
         },
         // 2.6.0은 이번 판의 네 줄만 적는다(2026-11-30). 차례와 문장은 앱(EdgeIndex/WhatsNew.cs)과 같다 - 첫 줄(굵게)이 새 기능인
@@ -692,13 +717,15 @@ const dict = {
           // 낱말이 없다. 한 장을 비우는 자리는 2026-08-03에 '내용 삭제'에서 '스티커 초기화'로
           // 바뀌었고, 전체를 지우는 '메모 전체 삭제'는 그대로다. 그래서 여기서는 버튼 이름을
           // 부르지 않고 '삭제'라는 일반적인 말로만 받는다 - 어느 쪽으로 지웠든 답이 같다.
-          a: '메모 내용을 삭제하기 직전에 사본이 자동으로 남습니다(앱을 종료할 때도 남습니다). 파일 이름이 날짜와 스티커 색으로 되어 있어 바로 찾을 수 있습니다. 예를 들면 backup_260728_yellow_0001.txt 형식입니다. 기본 폴더는 문서 폴더 안의 TabStick이며, 앱 메뉴 → 설정 → 메모 백업 위치에서 열어 보거나 변경할 수 있습니다.',
+          a: '메모 내용을 삭제하기 직전에 사본이 자동으로 남습니다(앱을 종료할 때도 남습니다). 파일 이름이 날짜와 스티커 색으로 되어 있어 바로 찾을 수 있습니다. 예를 들면 backup_260728_yellow_0001.txt 형식입니다. 기본 폴더는 문서 폴더 안의 TabStick이며, 앱 메뉴 → 설정 → 메모 → 백업 위치에서 열어 보거나 변경할 수 있습니다.',
+          // ▣ 2026-12-11(v3.0.0) 경로를 지금 앱 표기로 - 설정이 하위 탭으로 나뉘며 `메모 백업 위치`가 `메모` 탭의 `백업 위치`가 됐다.
         },
         {
           // 질문의 말과 눌러야 할 버튼 이름을 맞춘다 - UI 라벨이 '내보내기'다.
           // ⚠ '표 계산 프로그램'은 실무에서 안 쓰는 순화어투라 '스프레드시트'로 바꿨다.
           q: '적어 둔 메모를 파일로 내보낼 수 있나요?',
-          a: '네. 한 장만 따로 저장할 수도 있고(스티커 우클릭 → 저장), 아홉 장을 한꺼번에 내보낼 수도 있습니다(팔레트의 ••• → 스티커 관리 → 내보내기). 한꺼번에 내보낼 때는 텍스트와 CSV 중에서 선택할 수 있어 스프레드시트에서 바로 열 수 있습니다.',
+          // 2026-12-11(v3.0.0) 메뉴 이름이 `저장` → `저장-텍스트`로 바뀌었다.
+          a: '네. 한 장만 따로 저장할 수도 있고(스티커 우클릭 → 저장-텍스트), 아홉 장을 한꺼번에 내보낼 수도 있습니다(팔레트의 ••• → 스티커 관리 → 내보내기). 한꺼번에 내보낼 때는 텍스트와 CSV 중에서 선택할 수 있어 스프레드시트에서 바로 열 수 있습니다.',
         },
         {
           q: '다른 곳에 적어 둔 글을 메모로 가져올 수 있나요?',
@@ -708,13 +735,26 @@ const dict = {
           q: '메모에 적은 링크나 폴더 경로를 바로 열 수 있나요?',
           a: '네. Ctrl을 누른 채 클릭하면 기본 브라우저나 파일 탐색기로 바로 열립니다.',
         },
+        // 2026-12-11(v3.0.0) 두 문항 - 스티커 우클릭 메뉴에서 `앱 종료`가 빠져, 팔레트를 찾는 길과 끄는 길을 적는다. 찾기 → 끄기 순.
+        // 트레이 아이콘 왼쪽 클릭은 팔레트 보이기/숨기기, `팔레트 위치 리셋`은 작업 영역 오른쪽 아래 기본 자리로 옮긴다(숨어 있었으면 먼저 띄움).
+        // `^` 버튼 이름은 Windows 한국어판 표기(`숨겨진 아이콘 표시`).
+        {
+          q: '팔레트가 보이지 않을 때는 어떻게 찾나요?',
+          a: '작업 표시줄의 트레이 아이콘을 클릭하면 팔레트가 표시됩니다. 화면 밖으로 밀려났거나 둔 자리를 찾기 어렵다면 트레이 아이콘을 우클릭한 후 팔레트 위치 리셋을 선택합니다. 팔레트가 화면 오른쪽 아래 기본 위치로 이동합니다. 트레이 아이콘이 보이지 않으면 작업 표시줄 오른쪽의 ^ 버튼(숨겨진 아이콘 표시)을 클릭해 확인할 수 있습니다.',
+        },
+        {
+          // 끝 문장은 "끄면 잃는가"에 대한 답이다. 저장은 종료 때가 아니라 입력할 때 된다(앞 문항 `입력을 멈추면 곧바로 저장`).
+          q: '앱을 종료하려면 어떻게 해야 하나요?',
+          a: '팔레트의 빈 공간이나 트레이 아이콘을 우클릭한 후 앱 종료를 선택합니다. 팔레트를 숨겨도 앱은 트레이에서 계속 실행되므로, 완전히 종료하려면 이 방법을 사용합니다. 메모는 입력할 때마다 자동으로 저장됩니다.',
+        },
         {
           // ★ **길이가 아니라 어조가 문제였다**(2026-08-18). 이유를 한 문장으로 말하면 결정으로,
           // 여러 문장으로 늘어놓으면 변명으로 들린다. 뺀 말 둘: '본연'(꾸미기를 원한 사람을
           // 평가한다) · '열어 두었습니다'(개발자가 베푼 구도가 된다). 제한을 **사용자가 얻는
           // 것**으로 바꿔 말한다 - 색이 불변 인덱스라는 대원칙 그대로다.
           q: '스티커를 더 늘리거나, 메모를 꾸밀 수 있나요?',
-          a: '스티커는 9개로 고정입니다. 색만 보고 9개를 모두 기억할 수 있다는 것이 이 앱의 핵심이라, 개수를 늘리면 그 장점이 사라집니다. 꾸미기 기능을 최소화한 것도 같은 이유입니다. 다만 색상은 예외로, 여섯 칸의 프리셋을 원하는 대로 설정할 수 있습니다.',
+          a: '스티커는 9개로 고정입니다. 색만 보고 9개를 모두 기억할 수 있다는 것이 이 앱의 핵심이라, 개수를 늘리면 그 장점이 사라집니다. 꾸미기 기능을 최소화한 것도 같은 이유입니다. 다만 프리셋은 예외로, 여섯 칸마다 색과 글자 모양, 투명도를 원하는 대로 설정할 수 있습니다.',
+          // ▣ 2026-12-11(v3.0.0) 끝 문장 - 프리셋이 글자·투명도까지 갖게 됐다. `예외로` 틀은 그대로 둔다(제한을 고른 것으로 말하는 틀).
         },
         {
           // ▣ **여기만 '아닙니다'인 것은 그대로 둔다.** 통일하자는 제안이 있었지만, 앞의 둘은
@@ -782,15 +822,12 @@ const dict = {
     screenshots: {
       title: 'Features',
       items: [
-        {
-          // 제목의 its가 가리킬 것이 제목 안에 없었다(2026-08-18 검수). 스티커를 앞에 세운다.
-          title: 'Click a sticker, bring its window forward',
-          desc: 'However many windows you have open, clicking a sticker pulls its window to the front. No more hunting through identical taskbar icons — pick the window by its color.',
-        },
+        // ✘ 2026-12-11(v3.0.0) 첫 카드 'Click a sticker, bring its window forward'를 뺐다(국문 주석과 같다).
         {
           // 2026-09-14 교체. 국문 '스티커를 창에 부착'과 짝 - 바탕화면 스티커가 생겨 'Every'가 틀린 말이 됐다.
+          // 2026-12-11 끝 문장(검수 문안). `Or place it…`은 앞 문장(실수로 닫기)의 대안처럼 읽혀 `You can also`로 시작한다.
           title: 'Attach a sticker to a window',
-          desc: 'A sticker attached to a window moves with it, minimizes with it, and returns to the palette when the window closes. Close one by accident and what you wrote is still there.',
+          desc: 'A sticker attached to a window moves with it, minimizes with it, and returns to the palette when the window closes. Close one by accident and what you wrote is still there. You can also place one on the desktop and use it on its own, like an ordinary sticky note.',
         },
         {
           title: 'Manage with just nine stickers',
@@ -812,7 +849,7 @@ const dict = {
         },
         {
           title: 'Your own note and text colors',
-          desc: 'Save the note and text colors you like as presets, ready to pick whenever you want them.',
+          desc: 'Save the note and text colors you like as presets, ready to pick whenever you want them. You can also turn down the note’s background opacity to let the window behind show through.',
         },
         {
           // ▣ **두 문장으로 나눈다**(2026-08-18 검수). 한 문장에 서로 다른 예시 둘이 들어 있어
@@ -823,6 +860,12 @@ const dict = {
         {
           title: 'A small image on your note',
           desc: 'An image can sit behind the foot of a note. Pick a file of your own, then choose its size, how faint it is, and which side it rests on.',
+        },
+        // 2026-12-11(v3.0.0) - 국문 '팔레트는 가볍게, 투명하게-'와 짝. 제목은 `stays light`가 밝은 색(라이트 모드)으로 읽힐 수 있어
+        // 국문 '가볍게'의 뜻(거슬리지 않음)을 살렸다(검수).
+        {
+          title: 'A palette that stays out of the way',
+          desc: 'Make the palette background see-through and your stickers seem to float on the screen. Set the opacity to any level you like, or switch to the mini palette to show just one sticker.',
         },
       ],
     },
@@ -839,14 +882,17 @@ const dict = {
         // 국문 '파일로 내보내기'와 짝. 보관함의 영문 라벨은 Stickers다(tray.archive).
         { title: 'Export to a file', desc: 'Open Stickers to see all nine notes in one place, and export them as a TXT or CSV file.' },
         // 2026-11-30(v2.6.0) - 국문 '이미지로 저장'과 짝. 제목은 메뉴 라벨 `Save as image` 그대로다.
-        { title: 'Save as image', desc: 'Save a whole note as a PNG from the sticker’s right-click menu. It’s copied to the clipboard too, ready to paste into a chat or send to your phone.' },
+        // 2026-12-11(v3.0.0) 제목에 인쇄를 더하고 한 문장 - 메뉴 라벨은 그대로 `Save as image`·`Print`다.
+        { title: 'Save as image and print', desc: 'Save a whole note as a PNG from the sticker’s right-click menu. It’s copied to the clipboard too, ready to paste into a chat or send to your phone. Choose “Print” to preview the note, then print it or save it as a PDF.' },
         // ▣ 사용방법 3단계와 겹치던 절차 설명을 걷고 쓰임 쪽으로 돌렸다(2026-08-18 검수).
         { title: 'Lists and checkboxes', desc: 'Put a bullet or a dash at the head of your lines, and give a to-do a checkbox you can tick with Ctrl+click.' },
-        { title: 'Save your own colors', desc: 'Save a background and a text color in each of the six slots as presets, ready to pick whenever you want.' },
+        // 2026-12-11(v3.0.0) 'Save your own colors' → 'Save your own styles'(국문 '메모 스타일 만들기'와 짝).
+        { title: 'Save your own styles', desc: 'Save a background color, text color, text size and weight, line spacing and opacity in each of the six slots as presets, ready to pick whenever you want.' },
         // 'has left the palette'는 스티커가 스스로 나간 것으로 읽혔다(2026-08-18 검수).
         { title: 'Find a sticker', desc: 'Track down a sticker that’s out on a window and bring it back to the palette.' },
         // 국문 '트레이 메뉴'와 짝. 'Start with Windows' 카드는 2026-11-30에 뺐다(국문 주석).
-        { title: 'Palette shape and size', desc: 'Pick default, row, or column, then set the size you want. The palette is always a tray-menu click away.' },
+        // 2026-12-11(v3.0.0) 미니 팔레트 한 문장 - 모양 선택지가 아니라 따로 켜는 설정이라 문장을 나눴다(국문과 같다).
+        { title: 'Palette shape and size', desc: 'Pick default, row, or column, then set the size you want. Turn on the mini palette to show just one sticker. The palette is always a tray-menu click away.' },
         { title: 'Tray menu', desc: 'Hide the palette and the tray icon stays put. Right-click it for the same colors as the palette — pick up a sticker straight away, or reach Lock all and Stickers from there.' },
         // 2026-10-11 - 국문 카드 주석과 같다. 영문 푸터 링크 이름이 `Requests`라 "email"이라 부르지 않고 링크가 아래 있다고만
         // 말한다. `your language`는 그대로다 - 모든 나라 사람이 들어오는 페이지라 정확히 맞는 말이다.
@@ -887,7 +933,7 @@ const dict = {
         },
         {
           title: 'Stickers and settings',
-          desc: 'The ••• button on the palette opens the Stickers tab, and so does the tray menu: see all nine notes in one place, export them to a file, or delete them. Settings cover the palette shape, app and sticker size, text size and line spacing, note colors, dark/light, and language.',
+          desc: 'The ••• button on the palette opens the Stickers tab, and so does the tray menu: see all nine notes in one place, export them to a file, or delete them. Settings cover the palette shape, app and sticker size, note presets (colors and text), dark/light, and language; click the ? beside some settings to see what they do.',
         },
       ],
     },
@@ -910,15 +956,27 @@ const dict = {
       notesOlder: 'Older update notes',
       notesNewer: 'Newer update notes',
       notes: [
-        // 2.6.1 - 국문 카드 주석과 같다.
+        // 3.0.0 - 국문 카드 주석과 같다.
         {
-          version: '2.6.1',
-          lead: 2,
+          version: '3.0.0',
+          lead: 3,
           items: [
-            'In Settings, set “Palette background” to “Transparent” to make the palette see-through',
-            "A sticker on a window now detaches when dragged in any direction; to move stickers up or down, drag the note's title row",
-            'Turn on “Always attach at the top of the window” in Settings to have stickers attach at the top of the window',
+            'Turn on “Mini palette” in the Palette tab of Settings to shrink the palette to one sticker and the app menu button, then switch stickers with the mouse wheel or a right-click',
+            'Lower “Background opacity” in the Palette tab of Settings to make the palette see-through, and turn on “Always show border” to keep its border visible',
+            "A sticker on a window now detaches when dragged in any direction; to move a sticker up or down, drag its note's title row, or the handle at the top of the note when it has no title",
+            'Settings are now organized into Size, Sticker, Note, Palette and General tabs, and clicking the “?” beside some settings explains what they do',
+            "Choose “Print” from the sticker's right-click menu to preview a note, then print it or save it as a PDF",
+            'In “Edit preset”, you can now set text size and weight, line spacing and note background opacity; the default text style has moved from Settings into the presets, and applying a preset now applies its text style too',
+            "Turn on “Always attach at the top of the window” in the Sticker tab of Settings so a sticker on a window with no stickers yet lines up with the window's top edge",
+            'In the Note tab of Settings, you can now turn “Backups” off or remove every saved backup at once with “Delete all backups”',
+            'Turn on “Show edit time” in the Note tab of Settings to see at the bottom of a note when it was last edited',
+            'Turn on “Blank line between markers” in the Note tab of Settings to add a blank line between items when you put markers on several lines, except where one is already there',
+            'In the “Title” window, you can click “Now” even while “Clock” is on, without turning the clock off first',
+            "“Quit TabStick” has been removed from the sticker's right-click menu so it can't be clicked by accident; to quit, right-click an empty spot on the palette or the tray icon",
+            'When “Sticker size” and “Palette size” in the Size tab of Settings are set to the same percentage, stickers on windows are now the same size as those on the palette',
             "When you move the taskbar, the palette now moves to a spot the taskbar doesn't cover",
+            "Tray notifications no longer appear when you cancel attaching a sticker or launch TabStick while it's already running",
+            "A note's scroll bar now takes its color from the note's text color",
           ],
         },
         // 2.6.0 - 국문 카드 주석과 같다. 이번 판부터 설정·메뉴 이름을 둥근 따옴표로 가른다(검수 - 2번 이름이 for로 끝나 문장과 이어 읽혔다).
@@ -1225,11 +1283,12 @@ const dict = {
           // folder`로 바꾸자고 했는데, 앱 설정에 그 글자가 없어서 찾아 들어간 사람이 못 찾는다.
           // 랜딩이 앱 화면을 인용하는 자리는 앱 표기가 먼저다 - 용어 통일은 앱을 옮긴 다음이다.
           q: 'I deleted a note by mistake. Can I get it back?',
-          a: 'A copy is written automatically just before a note is deleted (and again when the app closes). The filename carries the date and the sticker color, so you can spot it at a glance — backup_260728_yellow_0001.txt, for instance. The folder defaults to TabStick under Documents; open or change it under the app menu → Settings → Note backup folder.',
+          a: 'A copy is written automatically just before a note is deleted (and again when the app closes). The filename carries the date and the sticker color, so you can spot it at a glance — backup_260728_yellow_0001.txt, for instance. The folder defaults to TabStick under Documents; open or change it under the app menu → Settings → Note → Backup folder.',
+          // ▣ 2026-12-11(v3.0.0) 경로를 지금 앱 표기로 - 설정 `Note` 탭의 `Backup folder`다(위 원칙 그대로, 앱이 바뀌어 따라간다).
         },
         {
           q: 'Can I export my notes to a file?',
-          a: 'Yes — one at a time or all at once. Right-click a sticker and choose Save for just that one; for everything, open Stickers from the ••• button on the palette and use Export. The bulk export offers plain text or CSV, so it opens directly in a spreadsheet.',
+          a: 'Yes — one at a time or all at once. Right-click a sticker and choose “Save as text” for just that one; for everything, open Stickers from the ••• button on the palette and use Export. The bulk export offers plain text or CSV, so it opens directly in a spreadsheet.',
         },
         {
           q: 'Can I import a text file into a note?',
@@ -1239,13 +1298,22 @@ const dict = {
           q: 'Can I open links and file paths from a note?',
           a: 'Yes. Ctrl+click opens a link in your default browser, or a path in File Explorer.',
         },
+        // 2026-12-11(v3.0.0) - 국문 두 문항과 짝. 메뉴 이름은 따옴표로 가른다(검수). `Show hidden icons`는 Windows 영문판 표기다.
+        {
+          q: 'I can’t see the palette. How do I find it?',
+          a: 'Click the tray icon on the taskbar to bring the palette up. If it slipped off screen or you lost track of where you put it, right-click the tray icon and choose “Reset palette position” to send it back to the bottom-right corner. If the tray icon isn’t visible, click the ^ arrow at the right end of the taskbar (Show hidden icons).',
+        },
+        {
+          q: 'How do I quit TabStick?',
+          a: 'Right-click an empty spot on the palette or the tray icon, then choose “Quit TabStick”. Hiding the palette keeps the app running in the tray, so use this to close it completely. Your notes are saved automatically as you type.',
+        },
         {
           // ★ **길이가 아니라 어조가 문제였다**(2026-08-18). 이유를 한 문장으로 말하면 결정으로,
           // 세 문장으로 말하면 변명으로 들린다. 그리고 'dressing it up'은 원한 사람을 깎는 말이라
           // 뺐다. 제한을 **사용자가 얻는 것**(색으로 아홉을 다 기억한다)으로 바꿔 말한다 -
           // 색이 불변 인덱스라는 대원칙 그대로다.
           q: 'Can I add more than nine stickers, or customize how a note looks?',
-          a: 'Nine is the limit, and that’s deliberate. The whole point is to keep notes few enough that you can remember every one of them by color — more stickers would work against that. Styling is kept light for the same reason. Colors are the exception: the six preset slots are yours to set up however you like.',
+          a: 'Nine is the limit, and that’s deliberate. The whole point is to keep notes few enough that you can remember every one of them by color — more stickers would work against that. Styling is kept light for the same reason. Presets are the exception: the six slots are yours to set up however you like, from colors to text style and opacity.',
         },
         {
           q: 'Do my notes go to a server?',
@@ -1302,16 +1370,14 @@ const dict = {
     screenshots: {
       title: '特長',
       items: [
-        {
-          title: '重なったウィンドウも、ステッカーひとつで。',
-          desc: 'ウィンドウをいくつ開いていても、ステッカーを押せば、そのウィンドウがすぐ手前に出てきます。タスクバーで似たアイコンを探し回らなくても、色を見ればすぐ分かります。',
-        },
+        // ✘ 2026-12-11(v3.0.0) 첫 카드 '重なったウィンドウも、ステッカーひとつで。'를 뺐다(국문 주석과 같다).
         {
           // 2026-09-14 교체. 국문 '스티커를 창에 부착'과 짝.
           // 제목은 체언지 + 마침표다(검수) - 특징 카드가 전부 그 꼴이고 `メモに、ちいさな絵を。`와 같은 「~を。」.
           // 본문은 `ウィンドウ`가 세 번 나오던 것을 `貼ると`로 시작해 두 번으로 줄였다.
           title: 'ステッカーを、ウィンドウに。',
-          desc: 'ステッカーをウィンドウに貼ると、そのウィンドウと一緒に動き、一緒に最小化され、閉じるとパレットに戻ります。うっかり閉じてしまっても、書いた内容はそのまま残っています。',
+          // 2026-12-11(v3.0.0) 끝 문장 - 국문과 같다(검수 문안).
+          desc: 'ステッカーをウィンドウに貼ると、そのウィンドウと一緒に動き、一緒に最小化され、閉じるとパレットに戻ります。うっかり閉じてしまっても、書いた内容はそのまま残っています。ウィンドウに貼らずにデスクトップに置けば、普通の付箋のように独立したメモとしても使えます。',
         },
         {
           title: '管理するのは、たった9枚。',
@@ -1333,7 +1399,7 @@ const dict = {
         },
         {
           title: '好きなメモの色と、文字色で。',
-          desc: 'お好みのメモの色と文字色を、あらかじめ決めておけます。',
+          desc: 'お好みのメモの色と文字色を、あらかじめ決めておけます。メモの背景の透明度を調整して、後ろのウィンドウが見えるようにすることもできます。',
         },
         {
           title: 'メモの中で、そのまま計算。',
@@ -1342,6 +1408,11 @@ const dict = {
         {
           title: 'メモに、ちいさな絵を。',
           desc: 'メモの下のほうに、背景として画像を置けます。好きな画像ファイルを選べます。サイズ・透明度・配置を調整できます。',
+        },
+        // 2026-12-11(v3.0.0) - 국문 '팔레트는 가볍게, 투명하게-'와 짝.
+        {
+          title: 'パレットは、軽く、透明に。',
+          desc: 'パレットの背景を透明にすると、ステッカーだけが画面に浮かんでいるように使えます。透明度は自由に調整でき、ミニパレットでステッカー1つだけを表示することもできます。',
         },
       ],
     },
@@ -1374,17 +1445,19 @@ const dict = {
         },
         // 2026-11-30(v2.6.0) - 국문 '이미지로 저장'과 짝. 제목은 메뉴 라벨 `画像として保存` 그대로다. 카드 본문이라 PNG 앞뒤를
         // 띄우지 않는다(옆 카드의 `TXTやCSV`와 같게).
+        // 2026-12-11(v3.0.0) 제목에 인쇄를 더하고 한 문장 - 메뉴 라벨은 그대로 `画像として保存`·`印刷`다.
         {
-          title: '画像として保存',
-          desc: 'ステッカーの右クリックメニューから、メモ全体をPNG画像として保存できます。クリップボードにもコピーされるので、チャットにそのまま貼り付けたり、スマートフォンに送ったりできます。',
+          title: '画像として保存・印刷',
+          desc: 'ステッカーの右クリックメニューから、メモ全体をPNG画像として保存できます。クリップボードにもコピーされるので、チャットにそのまま貼り付けたり、スマートフォンに送ったりできます。「印刷」を選べば、プレビューで確認してから印刷したり、PDFとして保存したりできます。',
         },
         {
           title: 'リストとチェックボックス',
           desc: '複数の行を選んで記号を押すと、各行の先頭に付きます。やることリストにはチェックボックスを付けて、Ctrl+クリックでチェックを付け外しできます。',
         },
+        // 2026-12-11(v3.0.0) 'メモの色づくり' → 'メモのスタイルづくり'(국문 '메모 스타일 만들기'와 짝, 검수 문안).
         {
-          title: 'メモの色づくり',
-          desc: 'メモの色を、お好みで変えてみてください。6つの枠それぞれに背景色と文字色をプリセットとして作っておき、いつでも選んで使えます。',
+          title: 'メモのスタイルづくり',
+          desc: 'メモの色や文字を、お好みで設定してみてください。6つの枠それぞれに背景色・文字色・文字サイズと太さ・行間・透明度をプリセットとして作っておき、いつでも選んで使えます。',
         },
         {
           title: 'ステッカー探し',
@@ -1392,7 +1465,8 @@ const dict = {
         },
         {
           title: 'パレットの形とサイズ',
-          desc: '標準・横・縦の3つの形と、お好みのサイズを選べます。パレットはトレイメニューからいつでも呼び戻せます。',
+          // 2026-12-11(v3.0.0) 미니 팔레트 한 문장 - 모양 선택지가 아니라 따로 켜는 설정이라 문장을 나눴다(국문과 같다).
+          desc: '標準・横・縦の3つの形から選び、サイズもお好みで調整できます。ミニパレットを使えば、ステッカー1つだけを表示することもできます。パレットはトレイメニューからいつでも呼び戻せます。',
         },
         {
           title: 'トレイメニュー',
@@ -1439,7 +1513,7 @@ const dict = {
         },
         {
           title: 'ステッカーの管理と設定',
-          desc: 'パレットの ••• ボタンを押すと[ステッカー]が開きます。トレイメニューからも開けます。9枚のメモの内容を一か所で見て、ファイルに書き出したり削除したりできます。設定では、パレットの形、アプリとステッカーのサイズ、文字サイズと行間、メモの色、ダーク/ライト、言語を変えられます。',
+          desc: 'パレットの ••• ボタンを押すと[ステッカー]が開きます。トレイメニューからも開けます。9枚のメモの内容を一か所で見て、ファイルに書き出したり削除したりできます。設定では、パレットの形、アプリとステッカーのサイズ、メモのプリセット（色と文字）、ダーク/ライト、言語を変えられます。一部の項目の横にある「?」をクリックすると説明を確認できます。',
         },
       ],
     },
@@ -1468,15 +1542,27 @@ const dict = {
       bothApps: '.NET 8 デスクトップ ランタイムを一度インストールしておけば、軽量版が使えるようになり、別のアプリ Edgetree も小さなファイル1つで使えます。（ダウンロード容量が小さく、メモリも実際の使用量で表示されます）',
       smartscreenNote: '初回起動時に「WindowsによってPCが保護されました」と表示された場合は、[詳細情報] → [実行] を押してください。',
       notes: [
-        // 2.6.1 - 국문 카드 주석과 같다.
+        // 3.0.0 - 국문 카드 주석과 같다.
         {
-          version: '2.6.1',
-          lead: 2,
+          version: '3.0.0',
+          lead: 3,
           items: [
-            '設定の「パレットの背景」で「透明」を選ぶと、パレットを透明にして使えるようになりました',
-            'ウィンドウに貼ったステッカーはどの方向にドラッグしても外れ、上下の位置はメモのタイトル行をドラッグして移動するように変更されました',
-            '設定の「常にウィンドウの上端に貼る」で、ステッカーがウィンドウの上端に貼られるように設定できるようになりました',
+            '設定の「パレット」タブで「ミニパレット」をオンにすると、パレットにステッカー1つとアプリメニューボタンだけが表示され、マウスホイールや右クリックでステッカーを切り替えられるようになりました',
+            '設定の「パレット」タブで「背景の不透明度」を下げるとパレットを透明にでき、「常に枠線を表示」で透明なパレットの枠線を常に表示できるようになりました',
+            'ウィンドウに貼ったステッカーはどの方向にドラッグしても外れ、上下の位置はメモのタイトル行を、タイトルを使っていないときはメモ上部のハンドルをドラッグして移動するように変更されました',
+            '設定が「サイズ」「ステッカー」「メモ」「パレット」「一般」のタブに分かれ、一部の項目名の横にある「?」をクリックすると説明を確認できるようになりました',
+            'ステッカーを右クリックして「印刷」を選ぶと、メモをプレビューで確認してから印刷したり、PDFとして保存したりできるようになりました',
+            '「プリセット」で文字サイズ・文字の太さ・行間とメモの背景の不透明度を指定できるようになり、文字の既定値は設定ではなくプリセットで指定し、プリセットを適用すると文字の見た目も一緒に適用されるように変更されました',
+            '設定の「ステッカー」タブで「常にウィンドウの上端に貼る」をオンにすると、ステッカーのないウィンドウではステッカーがウィンドウの上端にそろえて貼られるようになりました',
+            '設定の「メモ」タブで「バックアップ」をオフにしたり、「バックアップをすべて削除」で保存済みのバックアップをまとめて削除したりできるようになりました',
+            '設定の「メモ」タブで「更新時刻を表示」をオンにすると、メモの下部で最後に編集した時刻を確認できるようになりました',
+            '設定の「メモ」タブで「記号の間に空行」をオンにすると、複数行に記号を付けるときに、すでに空行がある箇所を除いて項目の間へ空行を入れられるようになりました',
+            '「タイトル」で「時計」を使っているときも、「現在時刻」をそのまま押せるようになりました',
+            '誤って終了しないよう、ステッカーの右クリックメニューから「TabStickを終了」が削除され、終了はパレットの空いている部分かトレイアイコンの右クリックメニューから選ぶように変更されました',
+            '設定の「サイズ」タブで「ステッカーサイズ」と「パレットサイズ」を同じ値にすると、ウィンドウに貼ったステッカーがパレットのステッカーと同じ大きさで表示されるように変更されました',
             'タスクバーの位置を変えると、パレットがタスクバーと重ならない位置へ移動するようになりました',
+            'ステッカーを貼るのを取り消したときや、起動中のアプリをもう一度起動したときに、トレイ通知が表示されないように変更されました',
+            'メモのスクロールバーの色が、メモの文字色に合わせて表示されるように変更されました',
           ],
         },
         // 2.6.0 - 국문 카드 주석과 같다. 3번 `Windows の起動時に`는 검수에서 넣었다(일문 설정 이름은 `起動時に`뿐이다).
@@ -1630,11 +1716,13 @@ const dict = {
         },
         {
           q: 'メモを間違えて削除しました。元に戻せますか？',
-          a: 'メモの内容を削除する直前に、コピーが自動で残ります（アプリを終了するときにも残ります）。ファイル名が日付とステッカーの色になっているので、すぐ見つけられます。たとえば backup_260728_yellow_0001.txt という形です。既定のフォルダーはドキュメント内の TabStick で、アプリメニュー → 設定 → メモのバックアップ先 から開いたり変更したりできます。',
+          a: 'メモの内容を削除する直前に、コピーが自動で残ります（アプリを終了するときにも残ります）。ファイル名が日付とステッカーの色になっているので、すぐ見つけられます。たとえば backup_260728_yellow_0001.txt という形です。既定のフォルダーはドキュメント内の TabStick で、アプリメニュー → 設定 → メモ → バックアップ先 から開いたり変更したりできます。',
+          // ▣ 2026-12-11(v3.0.0) 경로를 지금 앱 표기로 - 설정 `メモ` 탭의 `バックアップ先`다.
         },
         {
           q: '書いておいたメモを、ファイルに書き出せますか？',
-          a: 'はい。1枚だけ保存することも（ステッカーを右クリック → 保存）、9枚をまとめて書き出すこともできます（パレットの ••• → ステッカー → エクスポート）。まとめて書き出すときはテキストとCSVから選べるので、表計算ソフトでそのまま開けます。',
+          // 2026-12-11(v3.0.0) 메뉴 이름이 `保存` → `テキストとして保存`으로 바뀌었다.
+          a: 'はい。1枚だけ保存することも（ステッカーを右クリック → テキストとして保存）、9枚をまとめて書き出すこともできます（パレットの ••• → ステッカー → エクスポート）。まとめて書き出すときはテキストとCSVから選べるので、表計算ソフトでそのまま開けます。',
         },
         {
           q: 'ほかの場所に書いておいた文章を、メモに取り込めますか？',
@@ -1644,9 +1732,19 @@ const dict = {
           q: 'メモに書いたリンクやフォルダーのパスは、そのまま開けますか？',
           a: 'はい。Ctrlを押しながらクリックすると、既定のブラウザーやエクスプローラーですぐ開きます。',
         },
+        // 2026-12-11(v3.0.0) - 국문 두 문항과 짝(검수 문안). `^` 버튼 이름은 Windows 10/11 일본어판 표기
+        // `隠れているインジケーターを表示します`(끝의 します까지가 이름이다).
+        {
+          q: 'パレットが見当たらないときはどうすればいいですか？',
+          a: 'タスクバーのトレイアイコンをクリックするとパレットが表示されます。画面外に出てしまったり、置いた場所がわからなくなったりしたときは、トレイアイコンを右クリックして「パレットの位置をリセット」を選ぶと、画面右下の既定の位置に戻ります。トレイアイコンが見えないときは、タスクバー右端の ^（隠れているインジケーターを表示します）をクリックしてください。',
+        },
+        {
+          q: 'アプリを終了するにはどうすればいいですか？',
+          a: 'パレットの空いている部分かトレイアイコンを右クリックして、「TabStickを終了」を選びます。パレットを非表示にしてもアプリはトレイで動き続けるので、完全に終了するときはこの方法を使います。メモは入力するたびに自動で保存されます。',
+        },
         {
           q: 'ステッカーを増やしたり、メモを飾ったりできますか？',
-          a: 'ステッカーは9枚と決めています。色を見るだけで9枚すべてを覚えていられることがこのアプリのいちばん大事なところで、数を増やすとその良さが薄れてしまいます。見た目を飾る機能を最小限にしているのも同じ理由です。ただし色は例外で、6つの枠のプリセットを好きなように設定できます。',
+          a: 'ステッカーは9枚と決めています。色を見るだけで9枚すべてを覚えていられることがこのアプリのいちばん大事なところで、数を増やすとその良さが薄れてしまいます。見た目を飾る機能を最小限にしているのも同じ理由です。ただし、6つのプリセットでは、色や文字の見た目、透明度を自由に設定できます。',
         },
         {
           q: 'メモをサーバーに送っていますか？',
