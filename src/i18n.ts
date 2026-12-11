@@ -214,7 +214,7 @@ const dict = {
         // 앱 글자가 안 나온다). 미니 팔레트는 따로 카드를 세우지 않고 여기 끝 문장으로 받는다.
         {
           title: '팔레트는 가볍게, 투명하게-',
-          desc: '팔레트 배경을 투명하게 설정하면 스티커만 화면에 떠 있는 것처럼 사용할 수 있습니다. 투명도는 원하는 만큼 조정할 수 있고, 미니 팔레트로 스티커 하나만 표시할 수도 있습니다.',
+          desc: '팔레트 배경을 투명하게 설정하면 스티커만 화면에 떠 있는 것처럼 사용할 수 있습니다. 투명도는 원하는 만큼 조정할 수 있고, 미니 팔레트로 스티커 하나만 표시할 수도 있습니다. 앱 메뉴 버튼(•••)은 팔레트 빈 공간을 더블클릭해 보이거나 감출 수 있습니다.',
         },
         // '편리한 앱 메뉴' 카드는 2026-07-27에 뺐다. 관리 화면이 있다는 얘기라 어느 앱에나
         // 있는 것이고, 받을 이유를 만드는 힘이 여섯 중 제일 약했다. 캡처 spc-06은
@@ -870,7 +870,7 @@ const dict = {
         // 국문 '가볍게'의 뜻(거슬리지 않음)을 살렸다(검수).
         {
           title: 'A palette that stays out of the way',
-          desc: 'Make the palette background see-through and your stickers seem to float on the screen. Set the opacity to any level you like, or switch to the mini palette to show just one sticker.',
+          desc: 'Make the palette background see-through and your stickers seem to float on the screen. Set the opacity to any level you like, or switch to the mini palette to show just one sticker. Double-click an empty spot on the palette to show or hide the app menu button (•••).',
         },
       ],
     },
@@ -1420,7 +1420,7 @@ const dict = {
         // 2026-12-11(v3.0.0) - 국문 '팔레트는 가볍게, 투명하게-'와 짝.
         {
           title: 'パレットは、軽く、透明に。',
-          desc: 'パレットの背景を透明にすると、ステッカーだけが画面に浮かんでいるように使えます。透明度は自由に調整でき、ミニパレットでステッカー1つだけを表示することもできます。',
+          desc: 'パレットの背景を透明にすると、ステッカーだけが画面に浮かんでいるように使えます。透明度は自由に調整でき、ミニパレットでステッカー1つだけを表示することもできます。パレットの空いている部分をダブルクリックすると、アプリメニューボタン（•••）の表示と非表示を切り替えられます。',
         },
       ],
     },
