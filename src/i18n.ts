@@ -356,6 +356,7 @@ const dict = {
         // ▣ 같은 날 다섯째 줄(접힌 모서리 표시)을 더해 스무 줄이다 - 쓰던 사람이 업데이트하자마자 보는 변화라 위쪽이다.
         // ▣ 같은 날 블러 줄을 프리셋 줄 바로 다음에 더해 스물한 줄이다.
         // ▣ 같은 날 자물쇠 줄을 접힌 모서리 줄 바로 다음에 더해 스물두 줄이다.
+        // ▣ 12/13 설정 초기화 줄을 제목 줄 감추기 다음에 더해 스물세 줄이다.
         // 3.0.0은 열여섯 줄이다(2026-12-11, 검수 문안). 나오지 않은 2.6.1의 네 줄을 합쳤다. 문장은 앱(EdgeIndex/WhatsNew.cs)과 같고
         // **차례만 다르다** - 앱 창은 쓰던 사람이 놓치면 안 되는 드래그 분리가 첫 줄, 여기는 받을지 정하는 사람이 보는 자리라 새 기능
         // (미니 팔레트·투명 팔레트)이 먼저다. 앞의 셋을 굵게 세운다(`lead: 3`). 저장 메뉴 이름 변경은 GitHub 노트에만 있다.
@@ -380,6 +381,7 @@ const dict = {
             '설정의 [메모] 탭에서 [기호 사이 빈 줄]을 사용으로 설정하면 여러 줄에 기호를 적용할 때 이미 빈 줄이 있는 곳을 제외하고 항목 사이에 빈 줄을 추가할 수 있습니다',
             '[제목 입력]에서 [시계]를 사용 중일 때도 [현재 시간]을 바로 클릭할 수 있도록 변경되었습니다',
             '설정의 [메모] 탭에서 [제목 줄]을 [감추기](이전 [제목 있을 때만])로 설정하면 입력한 제목은 그대로 두고 화면과 인쇄, 이미지 저장, 툴팁에서 제목을 표시하지 않도록 변경되었습니다',
+            '설정의 [일반] 탭에서 [설정 초기화]를 실행하면 직접 입력한 메모의 제목과 내용은 그대로 두고 크기, 프리셋, 글자 크기 등도 함께 초기화되도록 변경되었습니다',
             '실수로 앱을 종료하지 않도록 [앱 종료]는 스티커 우클릭 메뉴 대신 팔레트 빈 공간이나 트레이 아이콘의 우클릭 메뉴에서 선택하도록 변경되었습니다',
             '설정의 [크기] 탭에서 [스티커 크기]와 [팔레트 크기]를 같은 값으로 설정하면 창에 붙은 스티커가 팔레트의 스티커와 같은 크기로 표시되도록 변경되었습니다',
             '작업 표시줄 위치를 변경하면 팔레트가 작업 표시줄과 겹치지 않는 위치로 이동하도록 변경되었습니다',
@@ -991,6 +993,7 @@ const dict = {
             'Turn on “Blank line between markers” in the Note tab of Settings to add a blank line between items when you put markers on several lines, except where one is already there',
             'In the “Title” window, you can click “Now” even while “Clock” is on, without turning the clock off first',
             "Setting “Title row” to “Hide” (formerly “Only when titled”) in the Note tab of Settings now keeps a note's title but hides it on screen and leaves it out of printouts, saved images and tooltips",
+            "“Reset settings” in the General tab of Settings now also resets your notes' size, preset, text size and other note settings, while keeping the titles and text you typed",
             "“Quit TabStick” has been removed from the sticker's right-click menu so it can't be clicked by accident; to quit, right-click an empty spot on the palette or the tray icon",
             'When “Sticker size” and “Palette size” in the Size tab of Settings are set to the same percentage, stickers on windows are now the same size as those on the palette',
             "When you move the taskbar, the palette now moves to a spot the taskbar doesn't cover",
@@ -1582,6 +1585,7 @@ const dict = {
             '設定の「メモ」タブで「記号の間に空行」をオンにすると、複数行に記号を付けるときに、すでに空行がある箇所を除いて項目の間へ空行を入れられるようになりました',
             '「タイトル」で「時計」を使っているときも、「現在時刻」をそのまま押せるようになりました',
             '設定の「メモ」タブで「タイトル行」を「非表示」（旧「タイトルがあるときだけ」）にすると、入力したタイトルは残したまま、画面・印刷・画像の保存・ツールチップでタイトルが表示されないように変更されました',
+            '設定の「一般」タブで「設定をリセット」を行うと、メモに入力したタイトルと本文はそのまま残り、サイズ、プリセット、文字サイズなども一緒にリセットされるようになりました',
             '誤って終了しないよう、ステッカーの右クリックメニューから「TabStickを終了」が削除され、終了はパレットの空いている部分かトレイアイコンの右クリックメニューから選ぶように変更されました',
             '設定の「サイズ」タブで「ステッカーサイズ」と「パレットサイズ」を同じ値にすると、ウィンドウに貼ったステッカーがパレットのステッカーと同じ大きさで表示されるように変更されました',
             'タスクバーの位置を変えると、パレットがタスクバーと重ならない位置へ移動するようになりました',
