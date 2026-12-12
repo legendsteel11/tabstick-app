@@ -355,6 +355,7 @@ const dict = {
         // ▣ 2026-12-12 넷째 줄(••• 보이기/감추기)을 더했다 - 굵은 셋(`lead: 3`) 바로 다음이라 굵지 않다. 앱 창은 투명 팔레트 줄 바로 다음이다.
         // ▣ 같은 날 다섯째 줄(접힌 모서리 표시)을 더해 스무 줄이다 - 쓰던 사람이 업데이트하자마자 보는 변화라 위쪽이다.
         // ▣ 같은 날 블러 줄을 프리셋 줄 바로 다음에 더해 스물한 줄이다.
+        // ▣ 같은 날 자물쇠 줄을 접힌 모서리 줄 바로 다음에 더해 스물두 줄이다.
         // 3.0.0은 열여섯 줄이다(2026-12-11, 검수 문안). 나오지 않은 2.6.1의 네 줄을 합쳤다. 문장은 앱(EdgeIndex/WhatsNew.cs)과 같고
         // **차례만 다르다** - 앱 창은 쓰던 사람이 놓치면 안 되는 드래그 분리가 첫 줄, 여기는 받을지 정하는 사람이 보는 자리라 새 기능
         // (미니 팔레트·투명 팔레트)이 먼저다. 앞의 셋을 굵게 세운다(`lead: 3`). 저장 메뉴 이름 변경은 GitHub 노트에만 있다.
@@ -367,6 +368,7 @@ const dict = {
             '창에 붙은 스티커는 어느 방향으로 드래그해도 분리되고, 위아래 위치는 메모 제목 줄을, 제목을 사용하지 않을 때는 상단 핸들을 드래그해서 이동하도록 변경되었습니다',
             '설정의 [팔레트] 탭 [앱 메뉴 버튼]이나 팔레트 빈 공간 더블클릭으로 ••• 버튼을 보이거나 감출 수 있으며, 감춘 상태에서는 같은 자리를 우클릭해 [앱 메뉴]를 열 수 있습니다',
             '메모가 적힌 스티커의 표시는 오른쪽 아래의 네모 대신 접힌 모서리가 기본이 되고, 설정의 [스티커] 탭 [메모 있음 표시]에서 두 모양 중 선택할 수 있도록 변경되었습니다',
+            '[편집 잠금] 상태인 메모의 스티커는 [현재 스티커 강조] 기호가 자물쇠 모양으로 표시되도록 변경되었습니다',
             '설정이 [크기], [스티커], [메모], [팔레트], [일반] 탭으로 구분되고, 일부 항목은 이름 옆의 [?]를 클릭해 설명을 확인할 수 있도록 변경되었습니다',
             '스티커 우클릭 메뉴의 [인쇄]로 메모를 미리보기로 확인한 후 인쇄하거나 PDF로 저장할 수 있습니다',
             '[프리셋 설정]에서 글자 크기, 글자 굵기, 행 간격과 메모 배경 불투명도를 지정할 수 있으며, 글자 기본값은 설정 대신 프리셋에서 지정하고 프리셋을 적용하면 글자 모양도 함께 적용되도록 변경되었습니다',
@@ -977,6 +979,7 @@ const dict = {
             "A sticker on a window now detaches when dragged in any direction; to move a sticker up or down, drag its note's title row, or the handle at the top of the note when it has no title",
             "Show or hide the ••• button with “App menu button” in the Palette tab of Settings or by double-clicking an empty spot on the palette; while it's hidden, right-click there and choose “App menu”",
             'Stickers with a written note now show a folded corner instead of a small square; to bring the square back, use “Note indicator” in the Sticker tab of Settings',
+            'When a note is locked for editing, the “Highlight current sticker” symbol on its sticker now appears as a lock icon',
             'Settings are now organized into Size, Sticker, Note, Palette and General tabs, and clicking the “?” beside some settings explains what they do',
             "Choose “Print” from the sticker's right-click menu to preview a note, then print it or save it as a PDF",
             'In “Edit preset”, you can now set text size and weight, line spacing and note background opacity; the default text style has moved from Settings into the presets, and applying a preset now applies its text style too',
@@ -1567,6 +1570,7 @@ const dict = {
             'ウィンドウに貼ったステッカーはどの方向にドラッグしても外れ、上下の位置はメモのタイトル行を、タイトルを使っていないときはメモ上部のハンドルをドラッグして移動するように変更されました',
             '設定の「パレット」タブの「アプリメニューボタン」か、パレットの空いている部分のダブルクリックで ••• ボタンの表示と非表示を切り替えられ、非表示のときはそこを右クリックして「アプリメニュー」を選べるようになりました',
             'メモが書かれたステッカーの目印が、右下の小さな四角から角を折った形に変更され、設定の「ステッカー」タブの「メモありの目印」で以前の四角も選べるようになりました',
+            '編集ロック中のメモのステッカーでは、「アクティブなステッカーを強調」の記号が鍵マークで表示されるように変更されました',
             '設定が「サイズ」「ステッカー」「メモ」「パレット」「一般」のタブに分かれ、一部の項目名の横にある「?」をクリックすると説明を確認できるようになりました',
             'ステッカーを右クリックして「印刷」を選ぶと、メモをプレビューで確認してから印刷したり、PDFとして保存したりできるようになりました',
             '「プリセット」で文字サイズ・文字の太さ・行間とメモの背景の不透明度を指定できるようになり、文字の既定値は設定ではなくプリセットで指定し、プリセットを適用すると文字の見た目も一緒に適用されるように変更されました',
