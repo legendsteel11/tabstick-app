@@ -196,7 +196,8 @@ const dict = {
         {
           title: '원하는 메모색, 글자색으로-',
           // 2026-12-11(v3.0.0) 끝 문장 - 프리셋 종이 불투명도(10%까지). `조정`은 방향을 말하지 않아 앱 라벨(`불투명도`)과 부딪히지 않는다.
-          desc: '원하는 메모색, 글자색으로 마음껏 미리 정해두고 사용할 수 있습니다. 메모 배경의 투명도를 조정해 뒤에 있는 창이 보이도록 할 수도 있습니다.',
+          // ▣ 2026-12-12 블러를 더했다. Windows의 `투명 효과`가 꺼져 있으면 흐려지지 않으므로 그 조건을 세 언어 모두 함께 적는다(빼지 않는다).
+          desc: '원하는 메모색, 글자색으로 마음껏 미리 정해두고 사용할 수 있습니다. 메모 배경의 투명도를 조정해 뒤에 있는 창이 블러 효과로 은은하게 비치도록 할 수도 있습니다. 블러는 윈도우 설정의 [개인 설정] → [색]에서 [투명 효과]가 활성화되어 있을 때 적용됩니다.',
         },
         // 2026-08-05 추가(v1.2.0). 캡처는 장 보는 페이지에 붙은 메모라, 무엇에 쓰는지가
         // 문장보다 그림에서 먼저 읽힌다.
@@ -252,7 +253,7 @@ const dict = {
         { title: '목록과 체크박스', desc: '여러 줄을 선택해 기호를 누르면 각 줄 앞에 붙습니다. 설정에서 [기호 사이 빈 줄]을 사용하면 항목 사이에 빈 줄을 자동으로 추가할 수 있습니다. 할 일에는 체크박스를 달아 Ctrl+클릭으로 사용하세요.' },
         // ▣ 2026-12-11(v3.0.0) '메모 색 만들기' → '메모 스타일 만들기' - 프리셋이 글자 크기·굵기·행 간격·투명도까지 갖게 되어 제목이 좁아졌다.
         //   새로 쓴 문장이라 문체 규칙의 어미(`~할 수 있습니다`)를 따른다(옛 `바꿔 보세요`는 권유형).
-        { title: '메모 스타일 만들기', desc: '메모지 색과 글자 모양을 프리셋으로 만들어 두고 언제든지 선택해 사용할 수 있습니다. 여섯 칸마다 배경색과 글자색, 글자 크기와 굵기, 행 간격, 투명도, 테두리 유무를 지정할 수 있습니다.' },
+        { title: '메모 스타일 만들기', desc: '메모지 색과 글자 모양을 프리셋으로 만들어 두고 언제든지 선택해 사용할 수 있습니다. 여섯 칸마다 배경색과 글자색, 글자 크기와 굵기, 행 간격, 투명도, 블러와 테두리 유무를 지정할 수 있습니다.' },
         { title: '스티커 찾기', desc: '팔레트에서 떠난 스티커를 추적하고 회수할 수 있습니다.' },
         // 2026-08-18. 원래 '자동 시작' 바로 앞에 세웠다 - 부팅으로 시작하면 트레이에서 뜨므로 두 칸이 이어 읽히게.
         // ▣ 2026-11-30(v2.6.0)에 '자동 시작' 카드를 뺐다 - 설정 한 줄이라 기능 카드로 세울 만하지 않다. 팔레트를 숨겨도 트레이에
@@ -352,6 +353,7 @@ const dict = {
       notes: [
         // ▣ 2026-12-12 넷째 줄(••• 보이기/감추기)을 더했다 - 굵은 셋(`lead: 3`) 바로 다음이라 굵지 않다. 앱 창은 투명 팔레트 줄 바로 다음이다.
         // ▣ 같은 날 다섯째 줄(접힌 모서리 표시)을 더해 스무 줄이다 - 쓰던 사람이 업데이트하자마자 보는 변화라 위쪽이다.
+        // ▣ 같은 날 블러 줄을 프리셋 줄 바로 다음에 더해 스물한 줄이다.
         // 3.0.0은 열여섯 줄이다(2026-12-11, 검수 문안). 나오지 않은 2.6.1의 네 줄을 합쳤다. 문장은 앱(EdgeIndex/WhatsNew.cs)과 같고
         // **차례만 다르다** - 앱 창은 쓰던 사람이 놓치면 안 되는 드래그 분리가 첫 줄, 여기는 받을지 정하는 사람이 보는 자리라 새 기능
         // (미니 팔레트·투명 팔레트)이 먼저다. 앞의 셋을 굵게 세운다(`lead: 3`). 저장 메뉴 이름 변경은 GitHub 노트에만 있다.
@@ -367,6 +369,7 @@ const dict = {
             '설정이 [크기], [스티커], [메모], [팔레트], [일반] 탭으로 구분되고, 일부 항목은 이름 옆의 [?]를 클릭해 설명을 확인할 수 있도록 변경되었습니다',
             '스티커 우클릭 메뉴의 [인쇄]로 메모를 미리보기로 확인한 후 인쇄하거나 PDF로 저장할 수 있습니다',
             '[프리셋 설정]에서 글자 크기, 글자 굵기, 행 간격과 메모 배경 불투명도를 지정할 수 있으며, 글자 기본값은 설정 대신 프리셋에서 지정하고 프리셋을 적용하면 글자 모양도 함께 적용되도록 변경되었습니다',
+            '메모 배경 불투명도를 낮추면 메모 뒤 화면이 흐리게 표시되며, [프리셋 설정]의 [블러]에서 프리셋마다 사용 여부를 선택할 수 있습니다',
             '메모 테두리는 설정 대신 [프리셋 설정]에서 프리셋마다 지정하도록 변경되었습니다',
             '설정의 [스티커] 탭에서 [항상 창 상단에 붙이기]를 사용으로 설정하면 스티커가 없는 창에서는 스티커를 창 상단과 정렬하여 붙일 수 있습니다',
             '설정의 [메모] 탭에서 [백업]을 사용하지 않도록 설정하거나, [백업 전체 삭제]로 저장된 백업을 한 번에 삭제할 수 있습니다',
@@ -713,8 +716,9 @@ const dict = {
         {
           // ⚠ '편법'을 뺐다 - 그 방식을 쓰는 다른 앱을 깎는 말로 읽힌다. 회사명보다 OS 이름이
           // 맞고, 이 맥락의 동사는 '허용'이 아니라 '지원'이다.
+          // ▣ 2026-12-12(v3.0.0) 앱 전체에 대한 말(공식 기능만 쓴다)을 빼고 이 질문(자동 부착)의 답만 남겼다 - 세 언어 같다.
           q: '닫았던 창을 다시 열면 메모가 자동으로 붙나요?',
-          a: '자동으로 붙지는 않습니다. Windows가 공식적으로 지원하는 기능만 써서 만들었고, 비공식적인 방법을 쓰면 구현할 수 있지만 의도적으로 넣지 않았습니다. 스티커는 팔레트에 돌아와 있으니 집어서 새 창에 붙이면 됩니다.',
+          a: '자동으로 붙지는 않습니다. 창을 다시 알아보려면 다른 프로그램에 비공식적인 방법으로 접근해야 해서 의도적으로 넣지 않았습니다. 스티커는 팔레트에 돌아와 있으니 집어서 새 창에 붙이면 됩니다.',
         },
         {
           // 아홉 중 이것만 평서문이라 목록에서 튀었다(2026-08-18 검수). '되살리다'가 아니라
@@ -856,7 +860,7 @@ const dict = {
         },
         {
           title: 'Your own note and text colors',
-          desc: 'Save the note and text colors you like as presets, ready to pick whenever you want them. You can also turn down the note’s background opacity to let the window behind show through.',
+          desc: 'Save the note and text colors you like as presets, ready to pick whenever you want them. You can also turn down the note’s background opacity to let the window behind show through with a soft blur. The blur works when “Transparency effects” is on in Windows Settings → Personalization → Colors.',
         },
         {
           // ▣ **두 문장으로 나눈다**(2026-08-18 검수). 한 문장에 서로 다른 예시 둘이 들어 있어
@@ -894,7 +898,7 @@ const dict = {
         // ▣ 사용방법 3단계와 겹치던 절차 설명을 걷고 쓰임 쪽으로 돌렸다(2026-08-18 검수).
         { title: 'Lists and checkboxes', desc: 'Put a bullet or a dash at the head of your lines, and turn on “Blank line between markers” in Settings to space the items out automatically. Give a to-do a checkbox you can tick with Ctrl+click.' },
         // 2026-12-11(v3.0.0) 'Save your own colors' → 'Save your own styles'(국문 '메모 스타일 만들기'와 짝).
-        { title: 'Save your own styles', desc: 'Save a background color, text color, text size and weight, line spacing and opacity, with or without a border, in each of the six slots as presets, ready to pick whenever you want.' },
+        { title: 'Save your own styles', desc: 'Save a background color, text color, text size and weight, line spacing and opacity, with blur and a border on or off, in each of the six slots as presets, ready to pick whenever you want.' },
         // 'has left the palette'는 스티커가 스스로 나간 것으로 읽혔다(2026-08-18 검수).
         { title: 'Find a sticker', desc: 'Track down a sticker that’s out on a window and bring it back to the palette.' },
         // 국문 '트레이 메뉴'와 짝. 'Start with Windows' 카드는 2026-11-30에 뺐다(국문 주석).
@@ -976,6 +980,7 @@ const dict = {
             'Settings are now organized into Size, Sticker, Note, Palette and General tabs, and clicking the “?” beside some settings explains what they do',
             "Choose “Print” from the sticker's right-click menu to preview a note, then print it or save it as a PDF",
             'In “Edit preset”, you can now set text size and weight, line spacing and note background opacity; the default text style has moved from Settings into the presets, and applying a preset now applies its text style too',
+            "Lowering a note's background opacity blurs what's behind it; turn this on or off for each preset with “Blur” in “Edit preset”",
             'The note border is now set for each preset in “Edit preset” instead of in Settings',
             "Turn on “Always attach at the top of the window” in the Sticker tab of Settings so a sticker on a window with no stickers yet lines up with the window's top edge",
             'In the Note tab of Settings, you can now turn “Backups” off or remove every saved backup at once with “Delete all backups”',
@@ -1284,10 +1289,9 @@ const dict = {
         },
         {
           // ▣ '못 하는 것'을 신뢰의 근거로 돌려 놓은 답이라 뜻은 그대로 두고 말만 고쳤다
-          // (2026-08-18 검수). tricks → undocumented workarounds가 이 맥락의 표준 단어이고,
-          // Microsoft → Windows가 자연스럽다.
+          // (2026-08-18 검수). 2026-12-12(v3.0.0) 앱 전체에 대한 말을 뺐다(국문 주석과 같다).
           q: 'If I reopen a window, does the note come back automatically?',
-          a: 'Not automatically. TabStick only uses what Windows officially supports. Reattaching on its own would mean relying on undocumented workarounds, so it’s left out on purpose. The sticker is waiting in the palette — pick it up, drop it on the new window, and carry on.',
+          a: 'Not automatically. Recognizing a reopened window would mean reaching into other programs in unofficial ways, so it’s left out on purpose. The sticker is waiting in the palette — pick it up, drop it on the new window, and carry on.',
         },
         {
           // ⚠⚠ **`Memo backup folder`는 앱의 실제 라벨이라 그대로 둔다.** 검수는 `Note backup
@@ -1410,7 +1414,7 @@ const dict = {
         },
         {
           title: '好きなメモの色と、文字色で。',
-          desc: 'お好みのメモの色と文字色を、あらかじめ決めておけます。メモの背景の透明度を調整して、後ろのウィンドウが見えるようにすることもできます。',
+          desc: 'お好みのメモの色と文字色を、あらかじめ決めておけます。メモの背景の透明度を調整して、後ろのウィンドウをやわらかくぼかして見せることもできます。ぼかしは、Windowsの「個人用設定」→「色」で「透明効果」がオンのときに適用されます。',
         },
         {
           title: 'メモの中で、そのまま計算。',
@@ -1468,7 +1472,7 @@ const dict = {
         // 2026-12-11(v3.0.0) 'メモの色づくり' → 'メモのスタイルづくり'(국문 '메모 스타일 만들기'와 짝, 검수 문안).
         {
           title: 'メモのスタイルづくり',
-          desc: 'メモの色や文字を、お好みで設定してみてください。6つの枠それぞれに背景色・文字色・文字サイズと太さ・行間・透明度・枠線の有無をプリセットとして作っておき、いつでも選んで使えます。',
+          desc: 'メモの色や文字を、お好みで設定してみてください。6つの枠それぞれに背景色・文字色・文字サイズと太さ・行間・透明度・ぼかしと枠線の有無をプリセットとして作っておき、いつでも選んで使えます。',
         },
         {
           title: 'ステッカー探し',
@@ -1566,6 +1570,7 @@ const dict = {
             '設定が「サイズ」「ステッカー」「メモ」「パレット」「一般」のタブに分かれ、一部の項目名の横にある「?」をクリックすると説明を確認できるようになりました',
             'ステッカーを右クリックして「印刷」を選ぶと、メモをプレビューで確認してから印刷したり、PDFとして保存したりできるようになりました',
             '「プリセット」で文字サイズ・文字の太さ・行間とメモの背景の不透明度を指定できるようになり、文字の既定値は設定ではなくプリセットで指定し、プリセットを適用すると文字の見た目も一緒に適用されるように変更されました',
+            'メモの背景の不透明度を下げると、メモの後ろの画面がぼかして表示され、プリセットごとに「ぼかし」でオン・オフを選べるようになりました',
             'メモの枠線は、設定ではなく「プリセット」でプリセットごとに指定するように変更されました',
             '設定の「ステッカー」タブで「常にウィンドウの上端に貼る」をオンにすると、ステッカーのないウィンドウではステッカーがウィンドウの上端にそろえて貼られるようになりました',
             '設定の「メモ」タブで「バックアップ」をオフにしたり、「バックアップをすべて削除」で保存済みのバックアップをまとめて削除したりできるようになりました',
@@ -1727,7 +1732,7 @@ const dict = {
         },
         {
           q: '閉じたウィンドウをもう一度開くと、メモは自動で貼り直されますか？',
-          a: '貼り直しは自動では行いません。TabStickは、Windowsが公式に用意している仕組みだけで作られています。非公式な方法を使えば実現できますが、あえて入れていません。ステッカーはパレットに戻っていますので、つまんで新しいウィンドウに貼ってください。',
+          a: '貼り直しは自動では行いません。開き直したウィンドウを見分けるには、ほかのアプリに非公式な方法で入り込む必要があるため、あえて入れていません。ステッカーはパレットに戻っていますので、つまんで新しいウィンドウに貼ってください。',
         },
         {
           q: 'メモを間違えて削除しました。元に戻せますか？',
