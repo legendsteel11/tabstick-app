@@ -214,7 +214,8 @@ const dict = {
         // 2026-12-11 추가(v3.0.0, 맨 끝 자리). 그림은 FHD 바탕화면에 팔레트 여러 모양을 둔 것(nsc-10, 1440x810으로 잘라 세 언어 공용 -
         // 앱 글자가 안 나온다). 미니 팔레트는 따로 카드를 세우지 않고 여기 끝 문장으로 받는다.
         {
-          title: '팔레트는 가볍게, 투명하게-',
+          // 제목은 투명만이 아니라 미니 팔레트·••• 감추기까지 받는 말로 둔다('원하는'은 앞 카드 둘이 이미 쓴다).
+          title: '팔레트는 취향에 맞게-',
           desc: '팔레트 배경을 투명하게 설정하면 스티커만 화면에 떠 있는 것처럼 사용할 수 있습니다. 투명도는 원하는 만큼 조정할 수 있고, 미니 팔레트로 스티커 하나만 표시할 수도 있습니다. 앱 메뉴 버튼(•••)은 팔레트 빈 공간을 더블클릭해 보이거나 감출 수 있습니다.',
         },
         // '편리한 앱 메뉴' 카드는 2026-07-27에 뺐다. 관리 화면이 있다는 얘기라 어느 앱에나
@@ -872,10 +873,9 @@ const dict = {
           title: 'A small image on your note',
           desc: 'An image can sit behind the foot of a note. Pick a file of your own, then choose its size, how faint it is, and which side it rests on.',
         },
-        // 2026-12-11(v3.0.0) - 국문 '팔레트는 가볍게, 투명하게-'와 짝. 제목은 `stays light`가 밝은 색(라이트 모드)으로 읽힐 수 있어
-        // 국문 '가볍게'의 뜻(거슬리지 않음)을 살렸다(검수).
+        // 2026-12-11(v3.0.0) - 국문 '팔레트는 취향에 맞게-'와 짝.
         {
-          title: 'A palette that stays out of the way',
+          title: 'A palette that suits you',
           desc: 'Make the palette background see-through and your stickers seem to float on the screen. Set the opacity to any level you like, or switch to the mini palette to show just one sticker. Double-click an empty spot on the palette to show or hide the app menu button (•••).',
         },
       ],
@@ -1424,9 +1424,9 @@ const dict = {
           title: 'メモに、ちいさな絵を。',
           desc: 'メモの下のほうに、背景として画像を置けます。好きな画像ファイルを選べます。サイズ・透明度・配置を調整できます。',
         },
-        // 2026-12-11(v3.0.0) - 국문 '팔레트는 가볍게, 투명하게-'와 짝.
+        // 2026-12-11(v3.0.0) - 국문 '팔레트는 취향에 맞게-'와 짝.
         {
-          title: 'パレットは、軽く、透明に。',
+          title: 'パレットは、お好みのスタイルで。',
           desc: 'パレットの背景を透明にすると、ステッカーだけが画面に浮かんでいるように使えます。透明度は自由に調整でき、ミニパレットでステッカー1つだけを表示することもできます。パレットの空いている部分をダブルクリックすると、アプリメニューボタン（•••）の表示と非表示を切り替えられます。',
         },
       ],
