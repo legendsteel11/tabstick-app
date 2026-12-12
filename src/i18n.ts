@@ -309,7 +309,7 @@ const dict = {
           title: '스티커 관리와 설정',
           // 2026-12-11(v3.0.0) 끝 문장 - 글자 기본값이 설정에서 프리셋으로 옮겨 가 옛 문장이 틀린 말이 됐다. 프리셋은 설정 `메모` 탭에서도
           //   편집된다. `?`는 일부 항목에만 있다.
-          desc: '팔레트의 ••• 버튼을 누르면 스티커 관리가 열립니다. 트레이 메뉴에서도 열 수 있습니다. 아홉 메모의 내용을 한자리에서 보고, 파일로 내보내거나 삭제할 수 있습니다. 설정에서는 팔레트 모양, 앱·스티커 크기, 메모 프리셋(색과 글자), 다크/라이트, 언어를 변경할 수 있고, 일부 항목은 옆의 ?를 클릭해 설명을 확인할 수 있습니다.',
+          desc: '팔레트의 ••• 버튼을 누르면 스티커 관리가 열립니다. 트레이 메뉴에서도 열 수 있습니다. 아홉 메모의 내용을 한자리에서 보고, 파일로 내보내거나 삭제할 수 있습니다. 설정에서는 팔레트 모양, 앱·스티커 크기, 메모 프리셋(색과 글자), 테마(시스템/다크/라이트), 언어를 변경할 수 있고, 일부 항목은 옆의 ?를 클릭해 설명을 확인할 수 있습니다.',
         },
       ],
     },
@@ -357,6 +357,8 @@ const dict = {
         // ▣ 같은 날 블러 줄을 프리셋 줄 바로 다음에 더해 스물한 줄이다.
         // ▣ 같은 날 자물쇠 줄을 접힌 모서리 줄 바로 다음에 더해 스물두 줄이다.
         // ▣ 12/13 설정 초기화 줄을 제목 줄 감추기 다음에 더해 스물세 줄이다.
+        // ▣ 같은 날 테마의 시스템 줄을 설정 초기화 줄 바로 앞에 더해 스물네 줄이다.
+        // ▣ 같은 날 디스플레이 배율 줄을 작업 표시줄 줄 바로 다음에 더해 스물다섯 줄이다.
         // 3.0.0은 열여섯 줄이다(2026-12-11, 검수 문안). 나오지 않은 2.6.1의 네 줄을 합쳤다. 문장은 앱(EdgeIndex/WhatsNew.cs)과 같고
         // **차례만 다르다** - 앱 창은 쓰던 사람이 놓치면 안 되는 드래그 분리가 첫 줄, 여기는 받을지 정하는 사람이 보는 자리라 새 기능
         // (미니 팔레트·투명 팔레트)이 먼저다. 앞의 셋을 굵게 세운다(`lead: 3`). 저장 메뉴 이름 변경은 GitHub 노트에만 있다.
@@ -375,16 +377,18 @@ const dict = {
             '[프리셋 설정]에서 글자 크기, 글자 굵기, 행 간격과 메모 배경 불투명도를 지정할 수 있으며, 글자 기본값은 설정 대신 프리셋에서 지정하고 프리셋을 적용하면 글자 모양도 함께 적용되도록 변경되었습니다',
             '메모 배경 불투명도를 낮추면 메모 뒤 화면이 흐리게 표시되며, [프리셋 설정]의 [블러]에서 프리셋마다 사용 여부를 선택할 수 있습니다',
             '메모 테두리는 설정 대신 [프리셋 설정]에서 프리셋마다 지정하도록 변경되었습니다',
-            '설정의 [스티커] 탭에서 [항상 창 상단에 붙이기]를 사용으로 설정하면 스티커가 없는 창에서는 스티커를 창 상단과 정렬하여 붙일 수 있습니다',
+            '설정의 [스티커] 탭에서 [항상 창 상단에 붙이기]를 사용으로 설정하면 스티커가 없는 창에서는 스티커를 창 상단에 붙일 수 있습니다',
             '설정의 [메모] 탭에서 [백업]을 사용하지 않도록 설정하거나, [백업 전체 삭제]로 저장된 백업을 한 번에 삭제할 수 있습니다',
             '설정의 [메모] 탭에서 [수정 시각 표시]를 사용으로 설정하면 메모 하단에서 마지막 수정 시각을 확인할 수 있습니다',
             '설정의 [메모] 탭에서 [기호 사이 빈 줄]을 사용으로 설정하면 여러 줄에 기호를 적용할 때 이미 빈 줄이 있는 곳을 제외하고 항목 사이에 빈 줄을 추가할 수 있습니다',
             '[제목 입력]에서 [시계]를 사용 중일 때도 [현재 시간]을 바로 클릭할 수 있도록 변경되었습니다',
             '설정의 [메모] 탭에서 [제목 줄]을 [감추기](이전 [제목 있을 때만])로 설정하면 입력한 제목은 그대로 두고 화면과 인쇄, 이미지 저장, 툴팁에서 제목을 표시하지 않도록 변경되었습니다',
+            '설정의 [일반] 탭 [테마]에 [시스템]이 추가되어, 앱 테마가 앱 실행 중에도 Windows의 라이트/다크 모드를 따르도록 변경되었습니다',
             '설정의 [일반] 탭에서 [설정 초기화]를 실행하면 직접 입력한 메모의 제목과 내용은 그대로 두고 크기, 프리셋, 글자 크기 등도 함께 초기화되도록 변경되었습니다',
             '실수로 앱을 종료하지 않도록 [앱 종료]는 스티커 우클릭 메뉴 대신 팔레트 빈 공간이나 트레이 아이콘의 우클릭 메뉴에서 선택하도록 변경되었습니다',
             '설정의 [크기] 탭에서 [스티커 크기]와 [팔레트 크기]를 같은 값으로 설정하면 창에 붙은 스티커가 팔레트의 스티커와 같은 크기로 표시되도록 변경되었습니다',
             '작업 표시줄 위치를 변경하면 팔레트가 작업 표시줄과 겹치지 않는 위치로 이동하도록 변경되었습니다',
+            '앱 실행 중에 디스플레이 배율을 변경하면 팔레트가 화면 밖으로 이동할 수 있던 문제를 수정했습니다',
             '스티커 붙이기를 취소하거나 실행 중인 앱을 다시 실행할 때 트레이 알림이 표시되지 않도록 변경되었습니다',
             '메모 스크롤바 색이 메모 글자색을 따르도록 변경되었습니다',
           ],
@@ -948,7 +952,7 @@ const dict = {
         },
         {
           title: 'Stickers and settings',
-          desc: 'The ••• button on the palette opens the Stickers tab, and so does the tray menu: see all nine notes in one place, export them to a file, or delete them. Settings cover the palette shape, app and sticker size, note presets (colors and text), dark/light, and language; click the ? beside some settings to see what they do.',
+          desc: 'The ••• button on the palette opens the Stickers tab, and so does the tray menu: see all nine notes in one place, export them to a file, or delete them. Settings cover the palette shape, app and sticker size, note presets (colors and text), appearance (system, dark or light), and language; click the ? beside some settings to see what they do.',
         },
       ],
     },
@@ -987,16 +991,18 @@ const dict = {
             'In “Edit preset”, you can now set text size and weight, line spacing and note background opacity; the default text style has moved from Settings into the presets, and applying a preset now applies its text style too',
             "Lowering a note's background opacity blurs what's behind it; turn this on or off for each preset with “Blur” in “Edit preset”",
             'The note border is now set for each preset in “Edit preset” instead of in Settings',
-            "Turn on “Always attach at the top of the window” in the Sticker tab of Settings so a sticker on a window with no stickers yet lines up with the window's top edge",
+            "Turn on “Always attach at the top of the window” in the Sticker tab of Settings so a sticker on a window with no stickers yet always goes at the top of the window",
             'In the Note tab of Settings, you can now turn “Backups” off or remove every saved backup at once with “Delete all backups”',
             'Turn on “Show edit time” in the Note tab of Settings to see at the bottom of a note when it was last edited',
             'Turn on “Blank line between markers” in the Note tab of Settings to add a blank line between items when you put markers on several lines, except where one is already there',
             'In the “Title” window, you can click “Now” even while “Clock” is on, without turning the clock off first',
             "Setting “Title row” to “Hide” (formerly “Only when titled”) in the Note tab of Settings now keeps a note's title but hides it on screen and leaves it out of printouts, saved images and tooltips",
+            '“Appearance” in the General tab of Settings now has a “System” option that follows Windows light or dark mode, even while the app is running',
             "“Reset settings” in the General tab of Settings now also resets your notes' size, preset, text size and other note settings, while keeping the titles and text you typed",
             "“Quit TabStick” has been removed from the sticker's right-click menu so it can't be clicked by accident; to quit, right-click an empty spot on the palette or the tray icon",
             'When “Sticker size” and “Palette size” in the Size tab of Settings are set to the same percentage, stickers on windows are now the same size as those on the palette',
             "When you move the taskbar, the palette now moves to a spot the taskbar doesn't cover",
+            'Fixed an issue where changing the display scale while the app is running could move the palette off the screen',
             "Tray notifications no longer appear when you cancel attaching a sticker or launch TabStick while it's already running",
             "A note's scroll bar now takes its color from the note's text color",
           ],
@@ -1534,7 +1540,7 @@ const dict = {
         },
         {
           title: 'ステッカーの管理と設定',
-          desc: 'パレットの ••• ボタンを押すと[ステッカー]が開きます。トレイメニューからも開けます。9枚のメモの内容を一か所で見て、ファイルに書き出したり削除したりできます。設定では、パレットの形、アプリとステッカーのサイズ、メモのプリセット（色と文字）、ダーク/ライト、言語を変えられます。一部の項目の横にある「?」をクリックすると説明を確認できます。',
+          desc: 'パレットの ••• ボタンを押すと[ステッカー]が開きます。トレイメニューからも開けます。9枚のメモの内容を一か所で見て、ファイルに書き出したり削除したりできます。設定では、パレットの形、アプリとステッカーのサイズ、メモのプリセット（色と文字）、テーマ（システム/ダーク/ライト）、言語を変えられます。一部の項目の横にある「?」をクリックすると説明を確認できます。',
         },
       ],
     },
@@ -1579,16 +1585,18 @@ const dict = {
             '「プリセット」で文字サイズ・文字の太さ・行間とメモの背景の不透明度を指定できるようになり、文字の既定値は設定ではなくプリセットで指定し、プリセットを適用すると文字の見た目も一緒に適用されるように変更されました',
             'メモの背景の不透明度を下げると、メモの後ろの画面がぼかして表示され、プリセットごとに「ぼかし」でオン・オフを選べるようになりました',
             'メモの枠線は、設定ではなく「プリセット」でプリセットごとに指定するように変更されました',
-            '設定の「ステッカー」タブで「常にウィンドウの上端に貼る」をオンにすると、ステッカーのないウィンドウではステッカーがウィンドウの上端にそろえて貼られるようになりました',
+            '設定の「ステッカー」タブで「常にウィンドウの上端に貼る」をオンにすると、ステッカーのないウィンドウではステッカーが常にウィンドウの上端に貼られるようになりました',
             '設定の「メモ」タブで「バックアップ」をオフにしたり、「バックアップをすべて削除」で保存済みのバックアップをまとめて削除したりできるようになりました',
             '設定の「メモ」タブで「更新時刻を表示」をオンにすると、メモの下部で最後に編集した時刻を確認できるようになりました',
             '設定の「メモ」タブで「記号の間に空行」をオンにすると、複数行に記号を付けるときに、すでに空行がある箇所を除いて項目の間へ空行を入れられるようになりました',
             '「タイトル」で「時計」を使っているときも、「現在時刻」をそのまま押せるようになりました',
             '設定の「メモ」タブで「タイトル行」を「非表示」（旧「タイトルがあるときだけ」）にすると、入力したタイトルは残したまま、画面・印刷・画像の保存・ツールチップでタイトルが表示されないように変更されました',
+            '設定の「一般」タブの「テーマ」に「システム」が追加され、アプリの実行中も Windows のライト/ダークモードに合わせてテーマが切り替わるようになりました',
             '設定の「一般」タブで「設定をリセット」を行うと、メモに入力したタイトルと本文はそのまま残り、サイズ、プリセット、文字サイズなども一緒にリセットされるようになりました',
             '誤って終了しないよう、ステッカーの右クリックメニューから「TabStickを終了」が削除され、終了はパレットの空いている部分かトレイアイコンの右クリックメニューから選ぶように変更されました',
             '設定の「サイズ」タブで「ステッカーサイズ」と「パレットサイズ」を同じ値にすると、ウィンドウに貼ったステッカーがパレットのステッカーと同じ大きさで表示されるように変更されました',
             'タスクバーの位置を変えると、パレットがタスクバーと重ならない位置へ移動するようになりました',
+            'アプリの実行中にディスプレイの拡大率を変更すると、パレットが画面の外に移動することがある問題を修正しました',
             'ステッカーを貼るのを取り消したときや、起動中のアプリをもう一度起動したときに、トレイ通知が表示されないように変更されました',
             'メモのスクロールバーの色が、メモの文字色に合わせて表示されるように変更されました',
           ],
