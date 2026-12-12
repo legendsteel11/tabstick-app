@@ -25,7 +25,7 @@ import StickerIcon from './StickerIcon.vue'
 // 2026-08-25에 한국어 아홉 장을 새로 찍어 갈아 끼웠다. 이름과 자리가 그대로 맞는다(nsc-01이
 // 첫 카드). 예전 배열은 spc-07, spc-01, spc-02… 순이라 번호와 자리가 어긋나 있었다.
 // 2026-12-11(v3.0.0): 첫 카드(창 전환, nsc-01)를 빼고 맨 끝에 투명 팔레트(nsc-10)를 더했다 - 여전히 아홉 칸이라 3열에 꽉 찬다.
-//   nsc-10은 FHD 바탕화면을 1440x810(16:9)으로 잘라 팔레트가 카드에서 조금 크게 보이게 했다. 앱 글자가 없어 세 언어가 함께 쓴다.
+//   앱 글자가 없어 세 언어가 함께 쓴다. 이 컷만 카드용 그림이 따로 있다(아래 CARD_CROP).
 //   nsc-01 파일은 남겨 둔다(지난 이력·되살릴 때).
 const KO = ['nsc-02.webp', 'nsc-03.webp', 'nsc-04.webp', 'nsc-05.webp', 'nsc-06.webp', 'nsc-07.webp', 'nsc-08.webp', 'nsc-09.webp', 'nsc-10.webp']
 const EN = ['nsc-en-02.webp', 'nsc-en-03.webp', 'nsc-en-04.webp', 'nsc-en-05.webp', 'nsc-en-06.webp', 'nsc-en-07.webp', 'nsc-en-08.webp', 'nsc-en-09.webp', 'nsc-10.webp']
@@ -41,6 +41,12 @@ const shots = computed(() =>
 /* 카드를 누르면 원본 크기로 펼친다. 카드 폭이 340px 남짓이라 카드에서는 무슨 화면인지만
    알리고, 글자를 읽는 몫은 확대창이 받는다. 그래서 카드 쪽에서 잘라 넣지 않는다. */
 const opened = ref<number | null>(null)
+
+/* 카드에는 잘라 낸 그림을, 확대창에는 전체 화면을 보여 주는 컷. 여기 없는 컷은 같은 그림을 쓴다.
+   nsc-10은 작은 팔레트 여럿이 화면 가운데에 모여 있어, 전체를 카드 크기로 줄이면 색 칸이 안 보인다.
+   카드용은 전체 그림의 (500, 295)에서 960x540을 자른 것이다 - 팔레트 묶음이 정가운데에 온다. */
+const CARD_CROP: Record<string, string> = { 'nsc-10.webp': 'nsc-10-card.webp' }
+const cardImage = (src: string) => `/screenshots/${CARD_CROP[src] ?? src}`
 const sources = computed(() => shots.value.map((src) => `/screenshots/${src}`))
 const alts = computed(() => t.value.screenshots.items.map((item) => item.title))
 </script>
@@ -58,7 +64,7 @@ const alts = computed(() => t.value.screenshots.items.map((item) => item.title))
       <div class="grid">
         <figure v-for="(item, i) in t.screenshots.items" :key="item.title" class="card">
           <button type="button" class="shot" @click="opened = i">
-            <img :src="`/screenshots/${shots[i]}`" :alt="item.title" loading="lazy" />
+            <img :src="cardImage(shots[i])" :alt="item.title" loading="lazy" />
           </button>
           <figcaption>
             <h3>{{ item.title }}</h3>
