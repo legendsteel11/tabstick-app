@@ -328,7 +328,8 @@ const dict = {
       portableDesc: '압축을 풀고 바로 실행합니다. 설치도 관리자 권한도 필요 없습니다.',
       // 받기 버튼 바로 위의 안심 한 줄. 히어로 배지와 같은 셋인데 여기는 결정 직전이라 빠짐없이
       // 다 적는다(`개인·기업·관공서 모두`). 망설일 이유가 아니라 받을 이유라 이 자리가 맞다.
-      assure: ['개인·기업·관공서 모두 무료', '광고 없음', '메모는 내 PC에만'],
+      // ▣ 2026-12-17 셋째 항목 `함께 설치되는 프로그램 없음`(검수본) - 세 받기 파일 모두 TabStick만 담는다. 다른 앱과 견주는 말로 쓰지 않는다.
+      assure: ['개인·기업·관공서 모두 무료', '광고 없음', '함께 설치되는 프로그램 없음', '메모는 내 PC에만'],
       assureSlash: false,
       lightTitle: '경량',
       lightDesc: '.NET 8 데스크톱 런타임이 필요합니다.',
@@ -782,7 +783,7 @@ const dict = {
           // ▣ **여기만 '아닙니다'인 것은 그대로 둔다.** 통일하자는 제안이 있었지만, 앞의 둘은
           // 안심시키는 자리라 '아니요'가 맞고 **여기는 프라이버시라 단호한 편이 값이다.**
           q: '서버에 메모를 전송하나요?',
-          a: '아닙니다. 메모는 사용자 PC에만 저장됩니다. 업데이트 안내를 위해 GitHub에서 새 버전이 나왔는지만 확인할 뿐이고, 그때도 메모나 개인정보는 보내지 않습니다.',
+          a: '아닙니다. 메모는 사용자 PC에만 저장됩니다. 업데이트 안내를 위해 GitHub에서 새 버전이 나왔는지만 확인할 뿐이고, 그때도 메모나 개인정보는 보내지 않습니다. 계정 가입이나 클라우드 연결이 필요 없어, 인터넷이 연결되지 않은 PC에서도 사용할 수 있습니다.',
         },
         {
           // 회사·관공서 PC 항목(2026-08-27). 서버 항목 바로 뒤가 자리다 - "밖으로 안 나간다"
@@ -967,7 +968,7 @@ const dict = {
       setupDesc: 'Download, click through, done — it lands in your Start menu and uninstalls cleanly.',
       portableTitle: 'Portable',
       portableDesc: 'Unzip and run. No installation, no admin rights.',
-      assure: ['Free for personal and commercial use', 'No ads', 'Your notes stay on your PC'],
+      assure: ['Free for personal and commercial use', 'No ads', 'No bundled software', 'Your notes stay on your PC'],
       assureSlash: false,
       lightTitle: 'Light',
       lightDesc: 'Needs the .NET 8 Desktop Runtime.',
@@ -1346,7 +1347,7 @@ const dict = {
         },
         {
           q: 'Do my notes go to a server?',
-          a: 'No. They are stored only on your PC. It checks GitHub for a newer version so it can let you know — even then, no notes or personal data are sent.',
+          a: 'No. They are stored only on your PC. It checks GitHub for a newer version so it can let you know — even then, no notes or personal data are sent. No account or cloud connection is needed, so it also works on a PC with no internet access.',
         },
         {
           // `my work PC` 한 마디가 회사·관공서를 다 덮는다 - 열거하면 어색하다(원어민 검수).
@@ -1556,7 +1557,7 @@ const dict = {
       portableTitle: 'ポータブル版',
       portableDesc: '解凍してすぐ実行できます。インストールも管理者権限も不要です。',
       // `を問わず`다 - `のいずれも`는 계약서 문체라 안심시키는 자리에 어울리지 않는다(원어민 검수).
-      assure: ['個人・法人・官公庁を問わず無料', '広告なし', 'メモはPCの中だけ'],
+      assure: ['個人・法人・官公庁を問わず無料', '広告なし', '同梱ソフトなし', 'メモはPCの中だけ'],
       assureSlash: true,
       lightTitle: '軽量版',
       lightDesc: '.NET 8 デスクトップ ランタイムが必要です。',
@@ -1786,7 +1787,7 @@ const dict = {
         },
         {
           q: 'メモをサーバーに送っていますか？',
-          a: 'いいえ。メモはお使いのPCの中だけに保存されます。更新のお知らせのために、GitHubで新しいバージョンが出ていないかを確認するだけで、そのときもメモや個人情報は送りません。',
+          a: 'いいえ。メモはお使いのPCの中だけに保存されます。更新のお知らせのために、GitHubで新しいバージョンが出ていないかを確認するだけで、そのときもメモや個人情報は送りません。アカウント登録やクラウドへの接続は不要なので、インターネットにつながっていないPCでも使えます。',
         },
         {
           // 2.4.1부터 인스톨러가 일본어로 뜬다(Japanese.isl). 그 전에는 대화상자가 영어라 "화면은 영어입니다"와 영어

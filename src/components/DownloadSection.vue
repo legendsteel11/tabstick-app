@@ -290,6 +290,16 @@ function trackDownload(build: 'setup' | 'portable' | 'light') {
   display: flex;
   align-items: center;
   gap: 7px;
+  /* 항목 안에서 줄이 끊기지 않게 - 줄은 항목 사이에서만 바뀐다(2026-12-17, 항목이 넷이 되며). */
+  white-space: nowrap;
+}
+
+/* 넷이 한 줄에 다 서지 않는 폭(한·영 약 760~790px 아래)에서는 구분 기호를 뺀다. 줄이 넘어가면
+   다음 줄이 구분 기호로 시작해 보였다. 이 폭에서는 항목 사이 간격만으로 나뉜다. */
+@media (max-width: 820px) {
+  .assure li + li::before {
+    display: none;
+  }
 }
 
 .assure li + li::before {
