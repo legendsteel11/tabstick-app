@@ -9,6 +9,7 @@ import HowToUseSection from './components/HowToUseSection.vue'
 import DownloadSection from './components/DownloadSection.vue'
 import FaqSection from './components/FaqSection.vue'
 import AppFooter from './components/AppFooter.vue'
+import BackToTop from './components/BackToTop.vue'
 
 // Initialize Vercel Analytics
 inject()
@@ -46,4 +47,5 @@ if (new URLSearchParams(location.search).get('from') === 'app') {
     <FaqSection />
   </main>
   <AppFooter />
+  <BackToTop />
 </template>

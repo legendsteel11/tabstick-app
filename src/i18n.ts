@@ -115,6 +115,8 @@ const dict = {
       howto: '사용방법',
       download: '다운로드',
       faq: '자주 묻는 질문',
+      // 헤더 메뉴가 아니라 좁은 화면의 떠 있는 단추(BackToTop)가 화면 낭독기에 읽히는 이름이다.
+      top: '맨 위로',
     },
     hero: {
       eyebrow: 'Windows 인덱스 스티커 메모',
@@ -814,6 +816,7 @@ const dict = {
       howto: 'How it works',
       download: 'Download',
       faq: 'FAQ',
+      top: 'Back to top',
     },
     hero: {
       eyebrow: 'Windows index-sticker notes',
@@ -1373,6 +1376,7 @@ const dict = {
       howto: '使い方',
       download: 'ダウンロード',
       faq: 'よくある質問',
+      top: 'ページの先頭へ',
     },
     hero: {
       eyebrow: 'Windows用 インデックスメモ',
